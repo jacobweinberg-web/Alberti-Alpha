@@ -1,0 +1,8 @@
+schema: tcad/subsystem@0
+id: plate
+name: Pre-drilled steel plate
+purpose: Model a ready-made tensile specimen with a central through-hole.
+risk: { rating: 2, why: "An illustrative virtual specimen with no intended load-bearing use." }
+difficulty: { rating: 1, why: "One rectangular solid with a circular hole." }
+source: model.py
+material: { name: Illustrative steel, density_g_cm3: 7.85, made: buy }

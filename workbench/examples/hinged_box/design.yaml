@@ -1,0 +1,36 @@
+schema: tcad/design@0
+id: hinged_box
+name: Keepsake box with a hinged lid and a drawer
+purpose: "Keeps small things: a servo opens the lid, and the drawer slides out by hand."
+
+requirements:
+  - id: REQ-SIZE
+    statement: The closed box is at most 50 mm tall
+    metric: envelope_z_mm
+    max: 50
+
+budgets:
+  mass_g: 80
+
+subsystems:
+  - box
+  - lid
+  - drawer
+
+connections:
+  # The lid swings open about the hinge pin at the back. Turning it the other way, or past
+  # 270 degrees, swings it into the box: [0, 300] fails with "lid hits box at 285 degrees".
+  # A micro servo opens it: about 1.8 kg cm at 4.8 V, and 0.1 s to turn 60 degrees.
+  - id: lid_on_box
+    put: lid/face:underside
+    onto: box/face:rim
+    hinge:
+      about: box/face:hinge_pin
+      axis: [-1, 0, 0]
+      range_deg: [0, 110]
+      drive: { name: SG90 micro servo, torque_n_mm: 176, speed_deg_s: 600 }
+  # The drawer pulls out of the front by hand. Pushing it further in hits the back of its bay.
+  - id: drawer_in_box
+    put: drawer/face:bottom
+    onto: box/face:bay_floor
+    slide: { axis: [0, -1, 0], range_mm: [0, 30] }

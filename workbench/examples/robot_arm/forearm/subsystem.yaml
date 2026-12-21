@@ -1,0 +1,10 @@
+schema: tcad/subsystem@0
+id: forearm
+name: Forearm
+purpose: Hangs from the end of the upper arm and carries the cup.
+risk: { rating: 4, why: "if it breaks a full cup falls and can spill a hot drink" }
+difficulty: { rating: 2, why: "a beam with a pivot hole and a cup holder" }
+source: model.py
+material:
+  name: PLA
+  density_g_cm3: 1.24

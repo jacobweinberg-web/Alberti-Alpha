@@ -1,0 +1,19 @@
+schema: tcad/subsystem@0
+id: screw
+name: Right-hand lead screw
+purpose: Convert clockwise turns to 8 mm of positive lift per revolution
+source: model.py
+material:
+  name: PLA
+  density_g_cm3: 1.24
+risk:
+  rating: 2
+  why: Pinch points at the moving outputs
+difficulty:
+  rating: 3
+  why: Check shaft fit, restraint and running clearance
+placement:
+  translate_mm:
+    - 13.5
+    - -22.016235249636
+    - 31

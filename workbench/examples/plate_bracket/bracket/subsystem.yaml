@@ -1,0 +1,24 @@
+schema: tcad/subsystem@0
+id: bracket
+name: L bracket
+purpose: Holds the load out at a right angle.
+risk: { rating: 6, why: "if it breaks, what it holds falls" }
+difficulty: { rating: 2, why: "an L with bolt holes that line up with the plate" }
+source: model.py
+material:
+  name: Aluminium 6061-T6
+  density_g_cm3: 2.70
+  made: workshop
+budgets:
+  mass_g: 60
+  envelope_mm: [60, 30, 45]
+interfaces:
+  - type: mechanical_mount
+    id: foot_mount
+    face: foot
+    bolt_pattern:
+      hole_diameter_mm: 5.5 # M5 clearance
+      holes: mount_holes
+      positions_mm:
+        - [-20, 0, 0]
+        - [20, 0, 0]

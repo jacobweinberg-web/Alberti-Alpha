@@ -1,0 +1,10 @@
+schema: tcad/subsystem@0
+id: upper_arm
+name: Upper arm
+purpose: Turned by the servo; lifts the forearm and the cup.
+risk: { rating: 4, why: "if it breaks a full cup falls and can spill a hot drink" }
+difficulty: { rating: 3, why: "carries a servo at one end and turns on another at the other" }
+source: model.py
+material:
+  name: PLA
+  density_g_cm3: 1.24

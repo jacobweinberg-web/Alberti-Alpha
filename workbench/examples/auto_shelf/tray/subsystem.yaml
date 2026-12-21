@@ -1,0 +1,10 @@
+schema: tcad/subsystem@0
+id: tray
+name: Screw tray
+purpose: A continuous rim keeps small hardware from rolling off the flat base.
+risk: { rating: 1, why: "A broken rim could spill small screws." }
+difficulty: { rating: 1, why: "Print flat on the base with vertical walls and an open top." }
+source: model.py
+material:
+  name: PLA
+  density_g_cm3: 1.24

@@ -1,0 +1,81 @@
+{
+  "plan": [
+    {
+      "id": "purpose",
+      "title": "What it is, and who uses it where",
+      "text": "**What is it, and who uses it where?** For a display model, distinguish fixed decoration from parts that turn, slide or lift off. Include handling and lifting in the plan."
+    },
+    {
+      "id": "work",
+      "title": "What it does, and what does the work",
+      "text": "**What does it do, and what does the work?** A motor, a hand, a spring or gravity."
+    },
+    {
+      "id": "size",
+      "title": "How big, and what load",
+      "text": "**How big, and what load?** In numbers."
+    },
+    {
+      "id": "pieces",
+      "title": "Which pieces, and how many of each",
+      "text": "**Which pieces?** The separate parts it would really be printed or bought as, and how many of each: a frame, an arm, a lid, an axle, a servo, screws, a bearing. One piece only when the real thing is one piece (a hook, a bracket, a clip), and then with what its job needs (mounting holes, a slot for the strap). A motor, bearing, magnet, board or battery comes from the parts library when it has one (`tcad parts`), never drawn from memory."
+    },
+    {
+      "id": "joins",
+      "title": "How each piece joins",
+      "text": "**How does each piece join?** Name the fixed joints, fasteners, hinges, slides and drives. What carries the load and what physically keeps each moving part attached throughout travel? State any intentional lift-off."
+    },
+    {
+      "id": "hold",
+      "title": "What holds each moving piece, and what it stands on",
+      "text": "**What holds each moving piece where it is left?** A motor, a lock pin, a detent, a spring, friction, its own weight on a stop, or nothing because it should swing (`hold`, below). And what does the whole thing stand on, and what stops it tipping over when it reaches out or carries its load: a base wide and heavy enough, or screws into the desk, or a clamp? Everything stands free on the floor unless `design.yaml` says `mounted:` with how it is held down (`mounted: two M4 screws into the desk`). The `stand` check tries every joint position with every load: it fails when the centre of mass leaves the footprint (it says by how many mm, on which side, and how much weight in the base would fix it) or when a moving piece goes below the floor. Prefer a wider or heavier base to `mounted:`; a mounting is not checked, and the build lists it as open, so its screws belong in the design too."
+    },
+    {
+      "id": "made",
+      "title": "How each piece is made, and from what",
+      "text": "**How is each piece made, and from what?** Printed (PLA, PETG) unless the job needs more; bought for standard parts (`made: buy`); a workshop only when nothing else will do (`made: workshop`), and say so."
+    },
+    {
+      "id": "risk",
+      "title": "What could fail, and who gets hurt",
+      "text": "**What could make it fail, and who gets hurt if it does?** Give each piece a `risk` from 1 to 10 for how badly someone could be hurt if it breaks or comes loose, and why (below)."
+    }
+  ],
+  "review": [
+    {
+      "id": "delivers",
+      "title": "It does what it is for",
+      "text": "Does it do what `purpose` says?"
+    },
+    {
+      "id": "drives",
+      "title": "A joint for every motion, a drive for every motor",
+      "text": "Does every planned motion have a joint and every motor a drive?"
+    },
+    {
+      "id": "unheld",
+      "title": "Nothing relies on staying put with nothing holding it",
+      "text": "Try pulling each moving part out in both directions at several poses. What stops it, how is that stop installed and what retains the stop? Check that the part can still move. Simulated joints alone cannot prove capture."
+    },
+    {
+      "id": "materials",
+      "title": "Each material suits its job and can be made",
+      "text": "Does each material suit its job, and can the person make it?"
+    },
+    {
+      "id": "parts",
+      "title": "Bought parts are real and sized",
+      "text": "Are the bought parts real and sized?"
+    },
+    {
+      "id": "unplanned",
+      "title": "Nothing there that was not planned",
+      "text": "Is anything there that was not planned?"
+    },
+    {
+      "id": "assembly",
+      "title": "It can be put together, step by step",
+      "text": "Can it be built, step by step, as a person with the parts on a table would put it together? The order; which screws, nuts and tools each step takes; whether each part can get to where it goes (a bearing into its seat, a servo into its pocket, a horn onto its spline, a nut into a slot a finger can reach); whether a screwdriver reaches every screw, with nothing built over it first; whether every bought part is really joined (a horn on every servo, a nut on every bolt, a seat for every bearing); and whether the wires have a way out. The reviewer writes the steps out in plain words and names any step that cannot be done; give the person those steps."
+    }
+  ]
+}

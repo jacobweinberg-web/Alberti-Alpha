@@ -1,0 +1,33 @@
+{
+  "id": "similarity",
+  "statement": "Two pendulums share g/L = 9.81 1/s^2, linear drag of 0.25 1/s and the same release, but differ in length, gravity and mass. Report the angle and angular velocity of each at every sample for 10 s. Their angles must agree to rounding; no reference solution is used.",
+  "equation": "theta'' = -(g/L) theta - c theta'",
+  "cases": {
+    "base": {
+      "length_m": 1.0,
+      "mass_kg": 1.0,
+      "gravity_m_s2": 9.81,
+      "angle_rad": 0.15,
+      "velocity_rad_s": 0.0,
+      "damping": { "model": "linear", "coefficient": 0.25, "unit": "1/s" }
+    },
+    "scaled": {
+      "length_m": 2.0,
+      "mass_kg": 3.0,
+      "gravity_m_s2": 19.62,
+      "angle_rad": 0.15,
+      "velocity_rad_s": 0.0,
+      "damping": { "model": "linear", "coefficient": 0.25, "unit": "1/s" }
+    }
+  },
+  "duration_s": 10,
+  "grids_hz": [120],
+  "columns": ["time_s", "angle_rad", "velocity_rad_s"],
+  "reference": {
+    "kind": "metamorphic",
+    "source": "the angle depends on g/L, the damping and the release only, not on length, gravity or mass separately",
+    "bound": { "angle_rad": 0.0 },
+    "bound_basis": "no reference solution; the two cases are compared with each other"
+  },
+  "tolerances": { "angle_rad": 1e-10 }
+}

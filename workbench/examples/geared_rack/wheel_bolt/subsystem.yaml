@@ -1,0 +1,8 @@
+schema: tcad/subsystem@0
+id: wheel_bolt
+name: Wheel axle bolt
+purpose: Seat an M5x16 socket head against the bridge and locate the wheel on its shank.
+source: model.py
+material: { name: Steel, density_g_cm3: 7.85, made: buy }
+risk: { rating: 2, why: A loose axle can let the gear disengage }
+difficulty: { rating: 2, why: Check the shoulder seat and bore alignment }

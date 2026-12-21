@@ -1,0 +1,8 @@
+schema: tcad/subsystem@0
+id: arm
+name: Lamp arm
+purpose: Attach the 44 mm pad to the flat back of the puck with heat-rated adhesive. Fix the hub to a matching MG996R servo horn with two M2 screws at opposite radii of 8 to 13 mm. The assembly approximates the horn face at the shaft tip. Leave cable slack at the pivot.
+source: model.py
+material: { name: PETG, density_g_cm3: 1.27 }
+risk: { rating: 4, why: A falling arm could bruise a hand. }
+difficulty: { rating: 3, why: Horn screws must align. }

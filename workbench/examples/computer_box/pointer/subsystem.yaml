@@ -1,0 +1,10 @@
+schema: tcad/subsystem@0
+id: pointer
+name: Position pointer
+purpose: Indicate the servo angle above the controller.
+risk: { rating: 2, why: The small rotating arm can catch on a nearby object. }
+difficulty: { rating: 2, why: A short arm and a round hub form one solid. }
+source: model.py
+material:
+  name: PLA
+  density_g_cm3: 1.24

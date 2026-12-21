@@ -1,0 +1,18 @@
+schema: tcad/subsystem@0
+id: kcd1_small
+name: Rocker switch KCD1, small (15 x 10.5 mm)
+purpose: Turns the power on and off. Snaps into a 14 x 9 mm hole in a panel.
+bought:
+  catalog: switch/kcd1_small
+  datasheet: https://www.zagroselec.ir/STFiles/GetAppDocument/1/True/d95a3f07-48ce-42c9-b34b-ac799df1ff4c.pdf
+  notes:
+    "Jinghan KCD1-101: cut a 14 x 9 mm hole; the clips grip a panel about 1 to 2 mm thick. Rated
+    6 A at 125 V. A larger 21 x 15 mm switch also sells as KCD1: check the size."
+  unconfirmed:
+    - the weight (2 g)
+    - the panel thickness the clips grip
+source: model.py
+material:
+  name: Plastic
+  density_g_cm3: 1.4045
+  made: buy

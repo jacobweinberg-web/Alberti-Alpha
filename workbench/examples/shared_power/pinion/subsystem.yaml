@@ -1,0 +1,16 @@
+schema: tcad/subsystem@0
+id: pinion
+name: Intermediate pinion
+purpose: Transmit torque from the intermediate shaft to the output gear
+source: model.py
+material:
+  name: PLA
+  density_g_cm3: 1.24
+placement:
+  translate_mm: [0, 0, 8]
+risk:
+  rating: 2
+  why: Simulated loads only, no physical fit or strength validation
+difficulty:
+  rating: 3
+  why: Inspect shaft alignment and clearances

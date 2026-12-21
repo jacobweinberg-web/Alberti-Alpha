@@ -1,0 +1,25 @@
+{
+  "id": "critical",
+  "statement": "A 4 m pendulum under 1 m/s^2 gravity is released at 0.15 rad from rest with linear drag of 1 1/s, exactly critical damping ((c/2)^2 = g/L). Report the angle and angular velocity at every sample for 20 s. It returns to rest without swinging past the vertical.",
+  "equation": "theta'' = -(g/L) theta - c theta'",
+  "cases": {
+    "base": {
+      "length_m": 4.0,
+      "mass_kg": 1.0,
+      "gravity_m_s2": 1.0,
+      "angle_rad": 0.15,
+      "velocity_rad_s": 0.0,
+      "damping": { "model": "linear", "coefficient": 1.0, "unit": "1/s" }
+    }
+  },
+  "duration_s": 20,
+  "grids_hz": [60],
+  "columns": ["time_s", "angle_rad", "velocity_rad_s"],
+  "reference": {
+    "kind": "closed_form",
+    "source": "critically damped limit: theta = exp(-c t / 2) (theta0 + (omega0 + c theta0 / 2) t)",
+    "bound": { "angle_rad": 1e-13, "velocity_rad_s": 1e-13 },
+    "bound_basis": "float64 rounding of the formula"
+  },
+  "tolerances": { "angle_rad": 1e-5, "velocity_rad_s": 1e-4 }
+}

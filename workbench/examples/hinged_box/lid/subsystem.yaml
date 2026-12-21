@@ -1,0 +1,10 @@
+schema: tcad/subsystem@0
+id: lid
+name: Hinged lid
+purpose: Covers the top and swings open on its hinge.
+risk: { rating: 2, why: "a light lid; a break can pinch a finger at most" }
+difficulty: { rating: 2, why: "a lid whose knuckles line up with the box" }
+source: model.py
+material:
+  name: PLA
+  density_g_cm3: 1.24

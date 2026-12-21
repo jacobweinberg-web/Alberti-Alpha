@@ -1,0 +1,19 @@
+schema: tcad/subsystem@0
+id: plate
+name: Bench plate
+purpose: Seat three parallel shafts and the carrier rest
+source: model.py
+material:
+  name: PLA
+  density_g_cm3: 1.24
+risk:
+  rating: 2
+  why: Pinch points at the moving outputs
+difficulty:
+  rating: 3
+  why: Check shaft fit, restraint and running clearance
+placement:
+  translate_mm:
+    - 0
+    - 0
+    - 0

@@ -1,0 +1,41 @@
+schema: tcad/subsystem@0
+id: nema17_40
+name: NEMA 17 stepper motor, 40 mm (17HS4401)
+purpose:
+  "Turns its 5 mm shaft in 1.8 degree steps from a stepper driver: for precise turning, belts and
+  lead screws."
+bought:
+  catalog: stepper/nema17_40
+  datasheet: https://www.handsontec.com/dataspecs/17HS4401S.pdf
+  torque_n_mm: 400
+  voltage_v: 2.6
+  current_a: 1.7
+  notes:
+    "400 N mm is holding torque (MotionKing's minimum); the torque it gives falls as it speeds up
+    and depends on the driver. 1.7 A per phase: run it from a stepper driver, never straight from a battery.
+    Corners drawn square."
+source: model.py
+material:
+  name: Steel and aluminium
+  density_g_cm3: 3.8527
+  made: buy
+interfaces:
+  - type: mechanical_mount
+    id: mount
+    face: mount
+    bolt_pattern:
+      hole_diameter_mm: 2.5
+      holes: mount_holes
+      positions_mm:
+        - - -15.5
+          - -15.5
+          - 0
+        - - -15.5
+          - 15.5
+          - 0
+        - - 15.5
+          - -15.5
+          - 0
+        - - 15.5
+          - 15.5
+          - 0

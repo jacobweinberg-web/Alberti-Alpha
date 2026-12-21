@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "box": "computer",
+  "joint": "pointer_turn",
+  "ticks": 180,
+  "states": [
+    { "target": 75, "when": "at_least", "value": 65, "next": 1 },
+    { "target": 75, "when": "after_ticks", "value": 20, "next": 2 },
+    { "target": 10, "when": "at_most", "value": 15, "next": 0 }
+  ]
+}

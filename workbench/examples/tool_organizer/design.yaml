@@ -1,0 +1,99 @@
+schema: tcad/design@0
+id: organizer
+name: Six-tool organizer
+purpose: >
+  Hold six small tools upright by gravity on a flat workbench. Print one solid PLA piece
+  within 65 x 45 x 25 mm and under 55 g. Two straight rows of three blind holes on
+  20 mm centers both ways take 8 mm shanks in front and 12 mm behind. Add 0.6 mm
+  to each diameter. Leave at least 3 mm under each 18 mm deep hole.
+budgets: { mass_g: 55, envelope_mm: [65, 45, 25] }
+subsystems: [holder]
+connections: []
+requirements:
+  - id: REQ-FRONT-LEFT
+    statement: Front left socket for an 8 mm shank with 0.6 mm diametral clearance.
+    metric: bore_error_mm
+    max: 0.01
+    bore:
+      piece: holder
+      tag: front_left
+      center_mm: [-20, -10, 21]
+      shank_mm: 8
+      clearance_mm: 0.6
+      depth_mm: 18
+      min_floor_mm: 3
+  - id: REQ-FRONT-MIDDLE
+    statement: Front middle socket for an 8 mm shank with 0.6 mm diametral clearance.
+    metric: bore_error_mm
+    max: 0.01
+    bore:
+      piece: holder
+      tag: front_middle
+      center_mm: [0, -10, 21]
+      shank_mm: 8
+      clearance_mm: 0.6
+      depth_mm: 18
+      min_floor_mm: 3
+  - id: REQ-FRONT-RIGHT
+    statement: Front right socket for an 8 mm shank with 0.6 mm diametral clearance.
+    metric: bore_error_mm
+    max: 0.01
+    bore:
+      piece: holder
+      tag: front_right
+      center_mm: [20, -10, 21]
+      shank_mm: 8
+      clearance_mm: 0.6
+      depth_mm: 18
+      min_floor_mm: 3
+  - id: REQ-REAR-LEFT
+    statement: Rear left socket for a 12 mm shank with 0.6 mm diametral clearance.
+    metric: bore_error_mm
+    max: 0.01
+    bore:
+      piece: holder
+      tag: rear_left
+      center_mm: [-20, 10, 21]
+      shank_mm: 12
+      clearance_mm: 0.6
+      depth_mm: 18
+      min_floor_mm: 3
+  - id: REQ-REAR-MIDDLE
+    statement: Rear middle socket for a 12 mm shank with 0.6 mm diametral clearance.
+    metric: bore_error_mm
+    max: 0.01
+    bore:
+      piece: holder
+      tag: rear_middle
+      center_mm: [0, 10, 21]
+      shank_mm: 12
+      clearance_mm: 0.6
+      depth_mm: 18
+      min_floor_mm: 3
+  - id: REQ-REAR-RIGHT
+    statement: Rear right socket for a 12 mm shank with 0.6 mm diametral clearance.
+    metric: bore_error_mm
+    max: 0.01
+    bore:
+      piece: holder
+      tag: rear_right
+      center_mm: [20, 10, 21]
+      shank_mm: 12
+      clearance_mm: 0.6
+      depth_mm: 18
+      min_floor_mm: 3
+  - id: REQ-PITCH
+    statement: Keep all adjacent socket centers 20 mm apart in both directions.
+    metric: bore_pitch_error_mm
+    max: 0.01
+    pitch:
+      piece: holder
+      pitch_mm: 20
+      pairs:
+        - [front_left, front_middle]
+        - [front_middle, front_right]
+        - [rear_left, rear_middle]
+        - [rear_middle, rear_right]
+        - [front_left, rear_left]
+        - [front_middle, rear_middle]
+        - [front_right, rear_right]

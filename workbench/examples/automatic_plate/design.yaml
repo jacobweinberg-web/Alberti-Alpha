@@ -1,0 +1,32 @@
+schema: tcad/design@0
+id: automatic_plate
+name: Drilled plate in axial tension
+purpose: Screen an illustrative pre-drilled steel plate under a 2000 N axial pull.
+subsystems: [plate]
+
+structural_cases:
+  - id: tension
+    piece: plate
+    study:
+      schema: tcad.step-solid/1
+      size_mm: 3
+      material: { young_modulus_mpa: 200000, poisson_ratio: 0.3, yield_strength_mpa: 250 }
+      supports: [{ face: x_min, axes: xyz }]
+      loads: [{ face: x_max, total_force_n: [2000, 0, 0] }]
+      provenance:
+        geometry: Synthetic 40 x 20 x 10 mm plate with a 6 mm through-hole
+        material: Illustrative isotropic material, unmeasured
+        supports: Ideal full clamp on the negative X end
+        loads: Illustrative static axial load distributed over the positive X end
+
+requirements:
+  - id: REQ-STRESS
+    statement: Peak von Mises stress under tension stays at or below 100 MPa.
+    structural_case: tension
+    metric: max_von_mises_mpa
+    max: 100
+  - id: REQ-DISPLACEMENT
+    statement: Maximum displacement under tension stays at or below 0.01 mm.
+    structural_case: tension
+    metric: max_displacement_mm
+    max: 0.01

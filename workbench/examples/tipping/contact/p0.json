@@ -1,0 +1,357 @@
+{
+  "protocol": "alberti.contact/1",
+  "source": {
+    "synthetic": false,
+    "description": "Zurek, Rebenda, Vrbka and Hartl (2026), doi:10.5281/zenodo.22671100, CC BY 4.0. Derived means and peak ratios from 2.1.01, 2.2.01 and 2.2.02.",
+    "instrument": "Bruker UMT TriboLab, DFH-100G, rigid steel compliance correction",
+    "recorded": "2026-05-20"
+  },
+  "interface": "P0 rubber bonded to PMMA, smooth spherical polyester pin, 20 mm radius",
+  "conditions": "Three fresh locations. Nominal 0.3 mm/s approach, 50 N hold for 1 s, 1 mm/s lateral. Preloaded ramp, peak resistance proxy and 6 to 14 mm sliding windows. Pin speed is a slip proxy. No independent interface motion or impact damping.",
+  "normal_model": "spring",
+  "friction_speed_m_s": 0.0001,
+  "traces": [
+    {
+      "id": "p0-1-compression",
+      "run_id": "p0-1",
+      "role": "fit",
+      "kind": "compression",
+      "preload_n": 11.837165,
+      "samples": [
+        {
+          "indentation_mm": 0.0211124,
+          "rate_mm_s": 0.1070871,
+          "normal_n": 15.56208
+        },
+        {
+          "indentation_mm": 0.0428348,
+          "rate_mm_s": 0.1085237,
+          "normal_n": 19.286995
+        },
+        {
+          "indentation_mm": 0.0645219,
+          "rate_mm_s": 0.1019207,
+          "normal_n": 23.076205
+        },
+        {
+          "indentation_mm": 0.0836031,
+          "rate_mm_s": 0.0942546,
+          "normal_n": 27.025175
+        },
+        {
+          "indentation_mm": 0.1022237,
+          "rate_mm_s": 0.0906158,
+          "normal_n": 31.08325
+        },
+        {
+          "indentation_mm": 0.1198494,
+          "rate_mm_s": 0.0858389,
+          "normal_n": 35.172475
+        },
+        {
+          "indentation_mm": 0.1365593,
+          "rate_mm_s": 0.0828992,
+          "normal_n": 39.386405
+        },
+        {
+          "indentation_mm": 0.1530091,
+          "rate_mm_s": 0.0778611,
+          "normal_n": 43.65292
+        },
+        {
+          "indentation_mm": 0.1673578,
+          "rate_mm_s": 0.0735829,
+          "normal_n": 47.8760632
+        }
+      ]
+    },
+    {
+      "id": "p0-1-breakaway",
+      "run_id": "p0-1",
+      "role": "fit",
+      "kind": "breakaway",
+      "samples": [
+        {
+          "normal_n": 49.0552,
+          "threshold_n": 64.3996888
+        }
+      ]
+    },
+    {
+      "id": "p0-1-sliding",
+      "run_id": "p0-1",
+      "role": "fit",
+      "kind": "sliding",
+      "samples": [
+        {
+          "speed_mm_s": 1.0021762,
+          "normal_n": 49.921392,
+          "tangent_n": -58.190569
+        },
+        {
+          "speed_mm_s": 0.998645,
+          "normal_n": 49.996195,
+          "tangent_n": -57.90157
+        },
+        {
+          "speed_mm_s": 1.0023847,
+          "normal_n": 49.8659848,
+          "tangent_n": -57.6640303
+        },
+        {
+          "speed_mm_s": 1.0004195,
+          "normal_n": 49.7793366,
+          "tangent_n": -57.4034168
+        },
+        {
+          "speed_mm_s": 0.9955279,
+          "normal_n": 49.789306,
+          "tangent_n": -57.708538
+        },
+        {
+          "speed_mm_s": 0.9965056,
+          "normal_n": 49.883595,
+          "tangent_n": -58.311082
+        },
+        {
+          "speed_mm_s": 0.994499,
+          "normal_n": 49.818137,
+          "tangent_n": -58.931857
+        },
+        {
+          "speed_mm_s": 0.9972125,
+          "normal_n": 49.906976,
+          "tangent_n": -59.71926
+        }
+      ]
+    },
+    {
+      "id": "p0-2-compression",
+      "run_id": "p0-2",
+      "role": "fit",
+      "kind": "compression",
+      "preload_n": 11.9864368,
+      "samples": [
+        {
+          "indentation_mm": 0.0172131,
+          "rate_mm_s": 0.0889053,
+          "normal_n": 15.8602526
+        },
+        {
+          "indentation_mm": 0.033784,
+          "rate_mm_s": 0.0872422,
+          "normal_n": 19.7812211
+        },
+        {
+          "indentation_mm": 0.0503651,
+          "rate_mm_s": 0.0841114,
+          "normal_n": 23.7514158
+        },
+        {
+          "indentation_mm": 0.0657463,
+          "rate_mm_s": 0.0840281,
+          "normal_n": 27.7216
+        },
+        {
+          "indentation_mm": 0.0822958,
+          "rate_mm_s": 0.0818238,
+          "normal_n": 31.7123
+        },
+        {
+          "indentation_mm": 0.0968394,
+          "rate_mm_s": 0.0768223,
+          "normal_n": 35.8137474
+        },
+        {
+          "indentation_mm": 0.1114883,
+          "rate_mm_s": 0.0759002,
+          "normal_n": 39.9336368
+        },
+        {
+          "indentation_mm": 0.1253138,
+          "rate_mm_s": 0.0723899,
+          "normal_n": 44.0137556
+        },
+        {
+          "indentation_mm": 0.1379337,
+          "rate_mm_s": 0.0701106,
+          "normal_n": 48.0140222
+        }
+      ]
+    },
+    {
+      "id": "p0-2-breakaway",
+      "run_id": "p0-2",
+      "role": "fit",
+      "kind": "breakaway",
+      "samples": [
+        {
+          "normal_n": 48.8604,
+          "threshold_n": 64.6506228
+        }
+      ]
+    },
+    {
+      "id": "p0-2-sliding",
+      "run_id": "p0-2",
+      "role": "fit",
+      "kind": "sliding",
+      "samples": [
+        {
+          "speed_mm_s": 0.9993814,
+          "normal_n": 50.112696,
+          "tangent_n": -57.614067
+        },
+        {
+          "speed_mm_s": 0.9987513,
+          "normal_n": 49.954897,
+          "tangent_n": -57.426611
+        },
+        {
+          "speed_mm_s": 0.9999526,
+          "normal_n": 50.05075,
+          "tangent_n": -57.462694
+        },
+        {
+          "speed_mm_s": 0.9990478,
+          "normal_n": 50.050358,
+          "tangent_n": -57.441118
+        },
+        {
+          "speed_mm_s": 1.0018924,
+          "normal_n": 50.056207,
+          "tangent_n": -57.516995
+        },
+        {
+          "speed_mm_s": 1.0001458,
+          "normal_n": 49.9436822,
+          "tangent_n": -57.3039782
+        },
+        {
+          "speed_mm_s": 0.9979681,
+          "normal_n": 50.0175111,
+          "tangent_n": -57.1714717
+        },
+        {
+          "speed_mm_s": 0.9984515,
+          "normal_n": 50.00555,
+          "tangent_n": -57.124567
+        }
+      ]
+    },
+    {
+      "id": "p0-3-compression",
+      "run_id": "p0-3",
+      "role": "held_out",
+      "kind": "compression",
+      "preload_n": 11.901455,
+      "samples": [
+        {
+          "indentation_mm": 0.0210521,
+          "rate_mm_s": 0.0996826,
+          "normal_n": 15.698455
+        },
+        {
+          "indentation_mm": 0.0399282,
+          "rate_mm_s": 0.0944049,
+          "normal_n": 19.674695
+        },
+        {
+          "indentation_mm": 0.058814,
+          "rate_mm_s": 0.0917785,
+          "normal_n": 23.707435
+        },
+        {
+          "indentation_mm": 0.0766396,
+          "rate_mm_s": 0.0883908,
+          "normal_n": 27.808355
+        },
+        {
+          "indentation_mm": 0.0941703,
+          "rate_mm_s": 0.0921761,
+          "normal_n": 31.862525
+        },
+        {
+          "indentation_mm": 0.1130045,
+          "rate_mm_s": 0.085651,
+          "normal_n": 35.8629632
+        },
+        {
+          "indentation_mm": 0.1272539,
+          "rate_mm_s": 0.0835712,
+          "normal_n": 39.8721158
+        },
+        {
+          "indentation_mm": 0.1447615,
+          "rate_mm_s": 0.085274,
+          "normal_n": 43.8074421
+        },
+        {
+          "indentation_mm": 0.159658,
+          "rate_mm_s": 0.0784024,
+          "normal_n": 47.8842684
+        }
+      ]
+    },
+    {
+      "id": "p0-3-breakaway",
+      "run_id": "p0-3",
+      "role": "held_out",
+      "kind": "breakaway",
+      "samples": [
+        {
+          "normal_n": 48.7825,
+          "threshold_n": 64.2346977
+        }
+      ]
+    },
+    {
+      "id": "p0-3-sliding",
+      "run_id": "p0-3",
+      "role": "held_out",
+      "kind": "sliding",
+      "samples": [
+        {
+          "speed_mm_s": 1.0028281,
+          "normal_n": 50.105297,
+          "tangent_n": -57.500987
+        },
+        {
+          "speed_mm_s": 0.9979271,
+          "normal_n": 50.024644,
+          "tangent_n": -57.262944
+        },
+        {
+          "speed_mm_s": 1.0035146,
+          "normal_n": 50.0177446,
+          "tangent_n": -56.9946465
+        },
+        {
+          "speed_mm_s": 0.9984762,
+          "normal_n": 50.0828444,
+          "tangent_n": -56.619197
+        },
+        {
+          "speed_mm_s": 0.997735,
+          "normal_n": 50.0301061,
+          "tangent_n": -56.2536525
+        },
+        {
+          "speed_mm_s": 1.0016196,
+          "normal_n": 50.0466812,
+          "tangent_n": -55.7893267
+        },
+        {
+          "speed_mm_s": 1.0026299,
+          "normal_n": 49.9647687,
+          "tangent_n": -55.321901
+        },
+        {
+          "speed_mm_s": 0.9995328,
+          "normal_n": 49.8572614,
+          "tangent_n": -55.0034653
+        }
+      ]
+    }
+  ]
+}

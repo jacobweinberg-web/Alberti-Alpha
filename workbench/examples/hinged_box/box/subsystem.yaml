@@ -1,0 +1,10 @@
+schema: tcad/subsystem@0
+id: box
+name: Box with a drawer bay
+purpose: "The body: carries the lid's hinge and the drawer bay."
+risk: { rating: 1, why: "a keepsake box; a break loses nothing but the box" }
+difficulty: { rating: 2, why: "a box with hinge knuckles and a drawer opening" }
+source: model.py
+material:
+  name: PLA
+  density_g_cm3: 1.24

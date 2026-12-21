@@ -1,0 +1,9 @@
+schema: tcad/subsystem@0
+id: light
+name: Solid PLA half
+purpose: Provide the lighter half of a bonded block on the negative Y side.
+source: model.py
+material: { name: PLA, density_g_cm3: 1.24, made: workshop }
+placement: { translate_mm: [0, -12.5, 125] }
+risk: { rating: 5, why: The falling block could injure a hand. }
+difficulty: { rating: 1, why: A rectangular solid. }

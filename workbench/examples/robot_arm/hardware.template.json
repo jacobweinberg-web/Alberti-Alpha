@@ -1,0 +1,19 @@
+{
+  "source": null,
+  "trial": "",
+  "model_sha256": "",
+  "scenario": "arm_cycle",
+  "setup": "",
+  "instrument": "",
+  "raw_recording": "",
+  "length_unit": "mm",
+  "time_unit": "ms",
+  "trigger_time": null,
+  "rise_uncertainty": null,
+  "time_uncertainty": null,
+  "samples": [
+    { "time": null, "height": null },
+    { "time": null, "height": null },
+    { "time": null, "height": null }
+  ]
+}

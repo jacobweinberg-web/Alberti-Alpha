@@ -1,0 +1,49 @@
+schema: tcad/design@0
+id: geared_arm
+name: Geared swing arm
+purpose: Swing a horizontal arm against an illustrative 9 N mm drag torque.
+mounted: Clamped to a test bench
+gear_train:
+  kind: pair
+  driver: 18
+  driven: 36
+  module_mm: 1
+  face_mm: 5
+  bore_mm: 5
+  backlash_mm: 0.1
+  # Illustrative drive, no physical calibration.
+  drive: { no_load_rpm: 120, stall_n_mm: 30, load_n_mm: 0, efficiency: 0.9 }
+  coupling: { joint: swing }
+subsystems:
+  - plate
+  - pinion
+  - wheel
+  - arm
+connections:
+  - id: pinion_seat
+    put: pinion/face:bottom
+    onto: plate
+    offset_mm:
+      - -13.5
+      - 0
+      - 0
+  - id: wheel_seat
+    put: wheel/face:bottom
+    onto: plate
+    offset_mm:
+      - 13.5
+      - 0
+      - 0
+  - id: swing
+    put: arm/face:seat
+    onto: wheel
+    hinge:
+      at_mm: [0, 0, 2.5]
+      axis: [0, 0, 1]
+      range_deg: [-70, 70]
+      friction_n_mm: 9
+requirements:
+  - id: REQ-MESH
+    statement: Verify the gear mesh through a loaded revolution
+    metric: loaded_gear_revolutions
+    min: 1

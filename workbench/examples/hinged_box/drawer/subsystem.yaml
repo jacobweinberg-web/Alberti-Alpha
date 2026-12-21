@@ -1,0 +1,10 @@
+schema: tcad/subsystem@0
+id: drawer
+name: Drawer
+purpose: Slides out of the bay at the front.
+risk: { rating: 1, why: "a break only spills small things" }
+difficulty: { rating: 2, why: "a drawer that slides in the box with a gap to print" }
+source: model.py
+material:
+  name: PLA
+  density_g_cm3: 1.24

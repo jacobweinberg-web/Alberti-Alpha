@@ -1,0 +1,45 @@
+schema: tcad/design@0
+id: sliding_case
+name: Sliding module case
+purpose: Hold a rectangular module under a captive sliding lid with a connector opening on the left.
+requirements:
+  - { id: REQ-LENGTH, statement: Closed length, metric: envelope_x_mm, max: 70 }
+  - { id: REQ-WIDTH, statement: Closed width, metric: envelope_y_mm, max: 45 }
+  - { id: REQ-HEIGHT, statement: Closed height, metric: envelope_z_mm, max: 24 }
+  - id: REQ-INSERT
+    statement: Insert the module from above and refit the lid
+    metric: insertion_overlap_mm3
+    max: 0
+    insertion:
+      receiver: base
+      size_mm: [50, 30, 12]
+      center_mm: [0, 0, 8]
+      entry: +z
+      side_clearance_mm: 1
+      headroom_mm: 1
+      removed: [lid]
+  - id: REQ-PORT
+    statement: Admit the plug through the left wall and leave material around the opening
+    metric: connector_overlap_mm3
+    max: 0
+    connector:
+      receiver: base
+      entry: -x
+      center_mm: [-28, 0, 8]
+      opening_mm: [13, 7]
+      plug_mm: [12, 6]
+      clearance_mm: 0.5
+      depth_mm: 2
+      reach_mm: 3
+      min_wall_mm: 2
+subsystems: [base, lid]
+connections:
+  - id: lid_slide
+    put: lid/face:underside
+    onto: base/face:rim
+    slide:
+      axis: [1, 0, 0]
+      range_mm: [0, 32]
+      hold: free
+      running_clearance_mm: 0.4
+      retention: { pull_axis: [0, 0, 1], max_play_mm: 0.5 }

@@ -1,0 +1,13 @@
+{
+  "schema": "tcad.step-solid/1",
+  "size_mm": 3,
+  "material": { "young_modulus_mpa": 200000, "poisson_ratio": 0.3, "yield_strength_mpa": 250 },
+  "supports": [{ "face": "x_min", "axes": "xyz" }],
+  "loads": [{ "face": "x_max", "total_force_n": [2000, 0, 0] }],
+  "provenance": {
+    "geometry": "Synthetic 40 x 20 x 10 mm plate with a 6 mm through-hole",
+    "material": "Illustrative isotropic material, unmeasured",
+    "supports": "Ideal full clamp on the negative X end",
+    "loads": "Illustrative static axial load distributed over the positive X end"
+  }
+}

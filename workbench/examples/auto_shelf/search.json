@@ -1,0 +1,4 @@
+{
+  "parameters": { "width_mm": [120, 110, 100, 90, 80] },
+  "max_builds": 5
+}

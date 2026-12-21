@@ -1,0 +1,18 @@
+schema: tcad/subsystem@0
+id: arm
+name: Lamp arm
+purpose: Carries the light, screwed to the servo horn's four holes.
+source: model.py
+material: { name: PETG, density_g_cm3: 1.27 }
+risk: { rating: 4, why: A falling arm could bruise a hand. }
+difficulty: { rating: 3, why: Horn screws must align. }
+interfaces:
+  - type: mechanical_mount
+    id: horn
+    face: horn
+    bolt_pattern:
+      {
+        hole_diameter_mm: 2.2,
+        holes: horn_holes,
+        positions_mm: [[10, 0, 0], [-10, 0, 0], [0, 10, 0], [0, -10, 0]],
+      }

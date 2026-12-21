@@ -1,0 +1,79 @@
+schema: tcad/design@0
+id: shaft_network
+name: Four-shaft power split
+purpose: Drive a fan by belt and a drum by gears and chain. Isolate a jam on the drum.
+subsystems:
+  - plate
+  - motor_gear
+  - lay_gear
+  - belt
+  - fan_pulley
+  - motor_pulley
+  - lay_sprocket
+  - drum_sprocket
+  - chain
+  - flywheel
+  - impeller
+  - winch
+shaft_network:
+  input: motor
+  drive: { no_load_rpm: 120, stall_n_mm: 30, load_n_mm: 0, efficiency: 0.9 }
+  shafts:
+    - id: motor
+      center_mm: [-13.5, -22.016235249636, 9.5]
+      pieces: [motor_gear, motor_pulley]
+    - id: layshaft
+      center_mm: [13.5, -22.016235249636, 9.5]
+      pieces: [lay_gear, lay_sprocket]
+    - id: fan
+      center_mm: [-13.5, 22.016235249636, 9.5]
+      pieces: [fan_pulley]
+    - id: drum
+      center_mm: [13.5, 22.016235249636, 9.5]
+      pieces: [drum_sprocket]
+  edges:
+    - kind: gear
+      source: motor
+      target: layshaft
+      driver: motor_gear
+      driven: lay_gear
+      module_mm: 1
+      driver_teeth: 18
+      driven_teeth: 36
+    - kind: belt
+      path_piece: belt
+      source: motor
+      target: fan
+      driver: motor_pulley
+      driven: fan_pulley
+      driver_diameter_mm: 12
+      driven_diameter_mm: 24
+    - kind: chain
+      path_piece: chain
+      source: layshaft
+      target: drum
+      driver: lay_sprocket
+      driven: drum_sprocket
+      pitch_mm: 3.175
+      driver_teeth: 12
+      driven_teeth: 24
+  branches:
+    - shaft: layshaft
+      piece: flywheel
+      load_n_mm: 9
+    - shaft: fan
+      piece: impeller
+      load_n_mm: 9
+    - shaft: drum
+      piece: winch
+      load_n_mm: 32.4
+      events:
+        - { at_s: 2, jammed: true }
+        - { at_s: 3, engaged: false }
+        - { at_s: 4, jammed: false }
+        - { at_s: 5, engaged: true }
+requirements:
+  - id: REQ-MESH
+    statement: Verify the gear mesh through a loaded revolution
+    metric: loaded_gear_revolutions
+    min: 1

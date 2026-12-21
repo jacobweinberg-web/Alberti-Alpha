@@ -1,0 +1,17 @@
+schema: tcad/subsystem@0
+id: disc_10x2_n52
+name: Neodymium disc magnet 10 x 2 mm, N52
+purpose: "Holds a lid, door or piece in place: pulls about 12.7 N (1.3 kg) straight off steel."
+bought:
+  catalog: magnet/disc_10x2_n52
+  datasheet: https://www.first4magnets.com/product/10mm-dia-x-2mm-thick-ultra-high-performance-n52-neodymium-magnet-13kg-pull-19344
+  notes:
+    first4magnets F670-N52, size within 0.1 mm. Pull is the maker's vertical pull; sideways it holds
+    only about 3 N (0.32 kg).
+  unconfirmed:
+    - the weight (1.18 g, worked out from the size)
+source: model.py
+material:
+  name: Nickel-plated NdFeB
+  density_g_cm3: 7.5121
+  made: buy

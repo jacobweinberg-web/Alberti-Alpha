@@ -1,0 +1,11 @@
+schema: tcad/subsystem@0
+id: cup
+name: Espresso cup
+purpose: "The load: a bought espresso cup."
+risk: { rating: 4, why: "a hot drink can spill" }
+difficulty: { rating: 1, why: "a plain cup" }
+source: model.py
+material:
+  name: Porcelain
+  density_g_cm3: 2.4
+  made: buy

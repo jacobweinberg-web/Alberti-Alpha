@@ -1,0 +1,89 @@
+{
+  "source": "https://doi.org/10.17632/nbz7hs4ckn.1",
+  "authors": "Andreas Gebhard and Marc Fickert",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "archive_sha256": "6daadf0ea913447d02e78355532d9eb89523635d999da8d8864e382edbabaa58",
+  "changes": "Force moments and channel fingerprints for seconds 10800 to 21599, plus final distance.",
+  "runs": [
+    {
+      "id": 555689,
+      "count": 10800,
+      "sum_mN": 51857841,
+      "sum_squares_mN2": 249021764281,
+      "min_mN": 4663,
+      "max_mN": 4900,
+      "final_distance_m": 3083.667,
+      "ambient_humidity_speed_sha256": "65573bbc7c955ccfbe5b0aff4c014566669fd4adefbe2959e448655506c462e2"
+    },
+    {
+      "id": 555690,
+      "count": 10800,
+      "sum_mN": 55939973,
+      "sum_squares_mN2": 289755977817,
+      "min_mN": 5105,
+      "max_mN": 5252,
+      "final_distance_m": 3083.667,
+      "ambient_humidity_speed_sha256": "65573bbc7c955ccfbe5b0aff4c014566669fd4adefbe2959e448655506c462e2"
+    },
+    {
+      "id": 555691,
+      "count": 10800,
+      "sum_mN": 47598553,
+      "sum_squares_mN2": 209790096549,
+      "min_mN": 4334,
+      "max_mN": 4500,
+      "final_distance_m": 3083.667,
+      "ambient_humidity_speed_sha256": "65573bbc7c955ccfbe5b0aff4c014566669fd4adefbe2959e448655506c462e2"
+    },
+    {
+      "id": 555692,
+      "count": 10800,
+      "sum_mN": 57513567,
+      "sum_squares_mN2": 306288741219,
+      "min_mN": 5190,
+      "max_mN": 5429,
+      "final_distance_m": 3083.667,
+      "ambient_humidity_speed_sha256": "65573bbc7c955ccfbe5b0aff4c014566669fd4adefbe2959e448655506c462e2"
+    },
+    {
+      "id": 555693,
+      "count": 10800,
+      "sum_mN": 52026617,
+      "sum_squares_mN2": 250646463177,
+      "min_mN": 4676,
+      "max_mN": 4908,
+      "final_distance_m": 3084.922,
+      "ambient_humidity_speed_sha256": "d5b336001f2461170e63f51242401e453751539cdc469e2c2ba4d606eff16a7d"
+    },
+    {
+      "id": 555694,
+      "count": 10800,
+      "sum_mN": 51585308,
+      "sum_squares_mN2": 246401333542,
+      "min_mN": 4704,
+      "max_mN": 4856,
+      "final_distance_m": 3084.922,
+      "ambient_humidity_speed_sha256": "d5b336001f2461170e63f51242401e453751539cdc469e2c2ba4d606eff16a7d"
+    },
+    {
+      "id": 555695,
+      "count": 10800,
+      "sum_mN": 50158013,
+      "sum_squares_mN2": 232952361803,
+      "min_mN": 4583,
+      "max_mN": 4709,
+      "final_distance_m": 3084.922,
+      "ambient_humidity_speed_sha256": "d5b336001f2461170e63f51242401e453751539cdc469e2c2ba4d606eff16a7d"
+    },
+    {
+      "id": 555696,
+      "count": 10800,
+      "sum_mN": 52875679,
+      "sum_squares_mN2": 258886014533,
+      "min_mN": 4819,
+      "max_mN": 4981,
+      "final_distance_m": 3084.922,
+      "ambient_humidity_speed_sha256": "d5b336001f2461170e63f51242401e453751539cdc469e2c2ba4d606eff16a7d"
+    }
+  ]
+}

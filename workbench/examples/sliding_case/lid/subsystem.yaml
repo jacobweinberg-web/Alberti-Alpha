@@ -1,0 +1,8 @@
+schema: tcad/subsystem@0
+id: lid
+name: Lid
+purpose: "Cover the module and slide by hand"
+risk: { rating: 1, why: "Small enclosure" }
+difficulty: { rating: 2, why: "Sliding parts must fit" }
+source: model.py
+material: { name: PLA, density_g_cm3: 1.24 }

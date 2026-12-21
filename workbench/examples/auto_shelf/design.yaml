@@ -1,0 +1,14 @@
+schema: tcad/design@0
+id: auto_shelf
+name: Shelf tray for small hardware
+purpose: Keep small screws together on a shelf in a shallow, flat-bottomed tray.
+requirements:
+  - id: REQ-MASS
+    statement: The modeled solid PLA tray weighs at most 25 g.
+    metric: mass_g
+    max: 25
+  - id: REQ-WIDTH
+    statement: The tray spans at least 96 mm across the shelf.
+    metric: envelope_x_mm
+    min: 96
+subsystems: [tray]

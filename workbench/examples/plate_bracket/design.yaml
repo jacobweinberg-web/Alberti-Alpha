@@ -1,0 +1,30 @@
+schema: tcad/design@0
+id: plate_bracket
+name: Bracket bolted to a base plate
+purpose: "Holds a part out from a wall: the L bracket bolts to the base plate, which mounts flat."
+
+requirements:
+  - id: REQ-MASS
+    statement: The assembly weighs at most 150 g
+    metric: mass_g
+    max: 150
+  - id: REQ-HEIGHT
+    statement: The assembly is at most 55 mm tall
+    metric: envelope_z_mm
+    max: 55
+  - id: REQ-LOAD
+    statement: The bracket carries 200 N at the top of the upright with a safety factor of 2
+    metric: min_safety_factor
+    min: 2
+
+budgets:
+  mass_g: 150
+
+subsystems:
+  - base_plate
+  - bracket
+
+connections:
+  - id: bracket_on_plate
+    a: base_plate.top_mount
+    b: bracket.foot_mount

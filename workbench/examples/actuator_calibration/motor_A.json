@@ -1,0 +1,483 @@
+{
+  "protocol": "alberti.calibration/1",
+  "actuator": {
+    "kind": "hinge",
+    "name": "A58-555-1280 motor A",
+    "conditions": "100% PWM, clockwise lift, nominal 12 V, 6.1 mm pulley arm"
+  },
+  "source": {
+    "synthetic": false,
+    "recorded": "published 2021, trial dates unknown",
+    "description": "dos Reis, Couto and Morandin Junior, doi:10.17632/2rkpsss6fd.2, CC BY 4.0. Mean 0.50 to 1.25 s per trial. See README.md.",
+    "instrument": "Arduino Mega 2560, encoder velocity at 100 Hz"
+  },
+  "units": {
+    "load": "N m",
+    "speed": "rpm"
+  },
+  "held_out_tolerance_speed": 40.0,
+  "traces": [
+    {
+      "id": "A-1kg-1",
+      "role": "fit",
+      "note": "StepLoaded-MotorA LA1, mean terminal voltage 11.8472 V",
+      "samples": [
+        {
+          "load": 0.059841000000000005,
+          "speed": 462.3333333333333
+        }
+      ]
+    },
+    {
+      "id": "A-1kg-2",
+      "role": "fit",
+      "note": "StepLoaded-MotorA LA169, mean terminal voltage 11.8571 V",
+      "samples": [
+        {
+          "load": 0.059841000000000005,
+          "speed": 463.12
+        }
+      ]
+    },
+    {
+      "id": "A-1kg-3",
+      "role": "fit",
+      "note": "StepLoaded-MotorA LA337, mean terminal voltage 11.8591 V",
+      "samples": [
+        {
+          "load": 0.059841000000000005,
+          "speed": 461.97333333333336
+        }
+      ]
+    },
+    {
+      "id": "A-1kg-4",
+      "role": "fit",
+      "note": "StepLoaded-MotorA LA505, mean terminal voltage 11.8633 V",
+      "samples": [
+        {
+          "load": 0.059841000000000005,
+          "speed": 462.97333333333336
+        }
+      ]
+    },
+    {
+      "id": "A-1kg-5",
+      "role": "fit",
+      "note": "StepLoaded-MotorA LA673, mean terminal voltage 11.8763 V",
+      "samples": [
+        {
+          "load": 0.059841000000000005,
+          "speed": 464.0
+        }
+      ]
+    },
+    {
+      "id": "A-1kg-6",
+      "role": "fit",
+      "note": "StepLoaded-MotorA LA841, mean terminal voltage 11.8736 V",
+      "samples": [
+        {
+          "load": 0.059841000000000005,
+          "speed": 464.94666666666666
+        }
+      ]
+    },
+    {
+      "id": "A-1kg-7",
+      "role": "fit",
+      "note": "StepLoaded-MotorA LA1009, mean terminal voltage 11.8797 V",
+      "samples": [
+        {
+          "load": 0.059841000000000005,
+          "speed": 466.38666666666666
+        }
+      ]
+    },
+    {
+      "id": "A-1kg-8",
+      "role": "fit",
+      "note": "StepLoaded-MotorA LA1177, mean terminal voltage 11.8824 V",
+      "samples": [
+        {
+          "load": 0.059841000000000005,
+          "speed": 466.48
+        }
+      ]
+    },
+    {
+      "id": "A-1kg-9",
+      "role": "fit",
+      "note": "StepLoaded-MotorA LA1345, mean terminal voltage 11.8881 V",
+      "samples": [
+        {
+          "load": 0.059841000000000005,
+          "speed": 467.8
+        }
+      ]
+    },
+    {
+      "id": "A-1kg-10",
+      "role": "fit",
+      "note": "StepLoaded-MotorA LA1513, mean terminal voltage 11.8672 V",
+      "samples": [
+        {
+          "load": 0.059841000000000005,
+          "speed": 464.9866666666667
+        }
+      ]
+    },
+    {
+      "id": "A-1kg-11",
+      "role": "fit",
+      "note": "StepLoaded-MotorA LA1681, mean terminal voltage 11.8865 V",
+      "samples": [
+        {
+          "load": 0.059841000000000005,
+          "speed": 467.5733333333333
+        }
+      ]
+    },
+    {
+      "id": "A-2kg-1",
+      "role": "fit",
+      "note": "StepLoaded-MotorA LN1, mean terminal voltage 11.7216 V",
+      "samples": [
+        {
+          "load": 0.11968200000000001,
+          "speed": 427.41333333333336
+        }
+      ]
+    },
+    {
+      "id": "A-2kg-2",
+      "role": "fit",
+      "note": "StepLoaded-MotorA LN169, mean terminal voltage 11.7803 V",
+      "samples": [
+        {
+          "load": 0.11968200000000001,
+          "speed": 437.50666666666666
+        }
+      ]
+    },
+    {
+      "id": "A-2kg-3",
+      "role": "fit",
+      "note": "StepLoaded-MotorA LN337, mean terminal voltage 11.7801 V",
+      "samples": [
+        {
+          "load": 0.11968200000000001,
+          "speed": 436.62666666666667
+        }
+      ]
+    },
+    {
+      "id": "A-2kg-4",
+      "role": "fit",
+      "note": "StepLoaded-MotorA LN505, mean terminal voltage 11.7677 V",
+      "samples": [
+        {
+          "load": 0.11968200000000001,
+          "speed": 433.93333333333334
+        }
+      ]
+    },
+    {
+      "id": "A-2kg-5",
+      "role": "fit",
+      "note": "StepLoaded-MotorA LN673, mean terminal voltage 11.7409 V",
+      "samples": [
+        {
+          "load": 0.11968200000000001,
+          "speed": 434.6
+        }
+      ]
+    },
+    {
+      "id": "A-2kg-6",
+      "role": "fit",
+      "note": "StepLoaded-MotorA LN841, mean terminal voltage 11.7535 V",
+      "samples": [
+        {
+          "load": 0.11968200000000001,
+          "speed": 430.52
+        }
+      ]
+    },
+    {
+      "id": "A-2kg-7",
+      "role": "fit",
+      "note": "StepLoaded-MotorA LN1009, mean terminal voltage 11.7496 V",
+      "samples": [
+        {
+          "load": 0.11968200000000001,
+          "speed": 434.6933333333333
+        }
+      ]
+    },
+    {
+      "id": "A-2kg-8",
+      "role": "fit",
+      "note": "StepLoaded-MotorA LN1177, mean terminal voltage 11.7415 V",
+      "samples": [
+        {
+          "load": 0.11968200000000001,
+          "speed": 431.16
+        }
+      ]
+    },
+    {
+      "id": "A-2kg-9",
+      "role": "fit",
+      "note": "StepLoaded-MotorA LN1345, mean terminal voltage 11.7508 V",
+      "samples": [
+        {
+          "load": 0.11968200000000001,
+          "speed": 433.53333333333336
+        }
+      ]
+    },
+    {
+      "id": "A-2kg-10",
+      "role": "fit",
+      "note": "StepLoaded-MotorA LN1513, mean terminal voltage 11.7404 V",
+      "samples": [
+        {
+          "load": 0.11968200000000001,
+          "speed": 430.7733333333333
+        }
+      ]
+    },
+    {
+      "id": "A-2kg-11",
+      "role": "fit",
+      "note": "StepLoaded-MotorA LN1681, mean terminal voltage 11.7551 V",
+      "samples": [
+        {
+          "load": 0.11968200000000001,
+          "speed": 431.53333333333336
+        }
+      ]
+    },
+    {
+      "id": "A-3kg-1",
+      "role": "held_out",
+      "note": "StepLoaded-MotorA MA1, mean terminal voltage 11.5273 V",
+      "samples": [
+        {
+          "load": 0.17952300000000002,
+          "speed": 377.62666666666667
+        }
+      ]
+    },
+    {
+      "id": "A-3kg-2",
+      "role": "held_out",
+      "note": "StepLoaded-MotorA MA194, mean terminal voltage 11.5275 V",
+      "samples": [
+        {
+          "load": 0.17952300000000002,
+          "speed": 378.8933333333333
+        }
+      ]
+    },
+    {
+      "id": "A-3kg-3",
+      "role": "held_out",
+      "note": "StepLoaded-MotorA MA387, mean terminal voltage 11.5453 V",
+      "samples": [
+        {
+          "load": 0.17952300000000002,
+          "speed": 380.6533333333333
+        }
+      ]
+    },
+    {
+      "id": "A-3kg-4",
+      "role": "held_out",
+      "note": "StepLoaded-MotorA MA580, mean terminal voltage 11.5541 V",
+      "samples": [
+        {
+          "load": 0.17952300000000002,
+          "speed": 382.6
+        }
+      ]
+    },
+    {
+      "id": "A-3kg-5",
+      "role": "held_out",
+      "note": "StepLoaded-MotorA MA773, mean terminal voltage 11.5451 V",
+      "samples": [
+        {
+          "load": 0.17952300000000002,
+          "speed": 383.14666666666665
+        }
+      ]
+    },
+    {
+      "id": "A-3kg-6",
+      "role": "held_out",
+      "note": "StepLoaded-MotorA MA966, mean terminal voltage 11.5217 V",
+      "samples": [
+        {
+          "load": 0.17952300000000002,
+          "speed": 378.50666666666666
+        }
+      ]
+    },
+    {
+      "id": "A-3kg-7",
+      "role": "held_out",
+      "note": "StepLoaded-MotorA MA1159, mean terminal voltage 11.5120 V",
+      "samples": [
+        {
+          "load": 0.17952300000000002,
+          "speed": 371.74666666666667
+        }
+      ]
+    },
+    {
+      "id": "A-3kg-8",
+      "role": "held_out",
+      "note": "StepLoaded-MotorA MA1352, mean terminal voltage 11.5077 V",
+      "samples": [
+        {
+          "load": 0.17952300000000002,
+          "speed": 373.08
+        }
+      ]
+    },
+    {
+      "id": "A-3kg-9",
+      "role": "held_out",
+      "note": "StepLoaded-MotorA MA1545, mean terminal voltage 11.4983 V",
+      "samples": [
+        {
+          "load": 0.17952300000000002,
+          "speed": 372.14666666666665
+        }
+      ]
+    },
+    {
+      "id": "A-3kg-10",
+      "role": "held_out",
+      "note": "StepLoaded-MotorA MA1738, mean terminal voltage 11.5423 V",
+      "samples": [
+        {
+          "load": 0.17952300000000002,
+          "speed": 383.58666666666664
+        }
+      ]
+    },
+    {
+      "id": "A-4kg-1",
+      "role": "held_out",
+      "note": "StepLoaded-MotorA MN1, mean terminal voltage 11.3869 V",
+      "samples": [
+        {
+          "load": 0.23936400000000002,
+          "speed": 349.26666666666665
+        }
+      ]
+    },
+    {
+      "id": "A-4kg-2",
+      "role": "held_out",
+      "note": "StepLoaded-MotorA MN204, mean terminal voltage 11.3447 V",
+      "samples": [
+        {
+          "load": 0.23936400000000002,
+          "speed": 342.2133333333333
+        }
+      ]
+    },
+    {
+      "id": "A-4kg-3",
+      "role": "held_out",
+      "note": "StepLoaded-MotorA MN407, mean terminal voltage 11.3124 V",
+      "samples": [
+        {
+          "load": 0.23936400000000002,
+          "speed": 333.2133333333333
+        }
+      ]
+    },
+    {
+      "id": "A-4kg-4",
+      "role": "held_out",
+      "note": "StepLoaded-MotorA MN610, mean terminal voltage 11.3316 V",
+      "samples": [
+        {
+          "load": 0.23936400000000002,
+          "speed": 333.46666666666664
+        }
+      ]
+    },
+    {
+      "id": "A-4kg-5",
+      "role": "held_out",
+      "note": "StepLoaded-MotorA MN813, mean terminal voltage 11.3603 V",
+      "samples": [
+        {
+          "load": 0.23936400000000002,
+          "speed": 339.76
+        }
+      ]
+    },
+    {
+      "id": "A-4kg-6",
+      "role": "held_out",
+      "note": "StepLoaded-MotorA MN1016, mean terminal voltage 11.3616 V",
+      "samples": [
+        {
+          "load": 0.23936400000000002,
+          "speed": 340.4533333333333
+        }
+      ]
+    },
+    {
+      "id": "A-4kg-7",
+      "role": "held_out",
+      "note": "StepLoaded-MotorA MN1219, mean terminal voltage 11.3351 V",
+      "samples": [
+        {
+          "load": 0.23936400000000002,
+          "speed": 333.18666666666667
+        }
+      ]
+    },
+    {
+      "id": "A-4kg-8",
+      "role": "held_out",
+      "note": "StepLoaded-MotorA MN1422, mean terminal voltage 11.3269 V",
+      "samples": [
+        {
+          "load": 0.23936400000000002,
+          "speed": 328.85333333333335
+        }
+      ]
+    },
+    {
+      "id": "A-4kg-9",
+      "role": "held_out",
+      "note": "StepLoaded-MotorA MN1625, mean terminal voltage 11.3565 V",
+      "samples": [
+        {
+          "load": 0.23936400000000002,
+          "speed": 334.7866666666667
+        }
+      ]
+    },
+    {
+      "id": "A-4kg-10",
+      "role": "held_out",
+      "note": "StepLoaded-MotorA MN1828, mean terminal voltage 11.3825 V",
+      "samples": [
+        {
+          "load": 0.23936400000000002,
+          "speed": 337.8
+        }
+      ]
+    }
+  ]
+}

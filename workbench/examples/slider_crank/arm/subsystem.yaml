@@ -1,0 +1,14 @@
+schema: tcad/subsystem@0
+id: arm
+name: Crank arm
+purpose: Move the big end on a 14 mm radius
+source: model.py
+material:
+  name: PLA
+  density_g_cm3: 1.24
+risk:
+  rating: 2
+  why: Moving gears, pins and pinch points
+difficulty:
+  rating: 3
+  why: Check running fits, pin alignment and retention

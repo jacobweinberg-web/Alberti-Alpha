@@ -1,0 +1,26 @@
+{
+  "id": "quadratic",
+  "statement": "A 1 m pendulum is released at 0.15 rad from rest with quadratic drag of 0.8 1/rad. Report the angle and angular velocity at every sample for 10 s. There is no closed form; the reference is a separate higher-order integration at a much finer step.",
+  "equation": "theta'' = -(g/L) theta - c |theta'| theta'",
+  "cases": {
+    "base": {
+      "length_m": 1.0,
+      "mass_kg": 1.0,
+      "gravity_m_s2": 9.81,
+      "angle_rad": 0.15,
+      "velocity_rad_s": 0.0,
+      "damping": { "model": "quadratic", "coefficient": 0.8, "unit": "1/rad" }
+    }
+  },
+  "duration_s": 10,
+  "grids_hz": [120],
+  "columns": ["time_s", "angle_rad", "velocity_rad_s"],
+  "reference": {
+    "kind": "numerical",
+    "source": "Dormand-Prince fifth-order Runge-Kutta at a fixed step, 32 steps per sample (3840 Hz)",
+    "substeps": 32,
+    "bound": { "angle_rad": 1.2e-13, "velocity_rad_s": 4e-13 },
+    "bound_basis": "largest difference from the same method at 16 steps per sample (1.103e-13 rad, 3.682e-13 rad/s), which exceeds the finer run's own error"
+  },
+  "tolerances": { "angle_rad": 1e-5, "velocity_rad_s": 1e-4 }
+}

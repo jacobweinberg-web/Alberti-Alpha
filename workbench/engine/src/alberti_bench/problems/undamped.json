@@ -1,0 +1,25 @@
+{
+  "id": "undamped",
+  "statement": "A 1 m pendulum is released at 0.15 rad from rest with no damping. Report the angle, angular velocity and linearized energy at every sample for 10 s. The energy must stay at its initial value.",
+  "equation": "theta'' = -(g/L) theta",
+  "cases": {
+    "base": {
+      "length_m": 1.0,
+      "mass_kg": 1.0,
+      "gravity_m_s2": 9.81,
+      "angle_rad": 0.15,
+      "velocity_rad_s": 0.0,
+      "damping": { "model": "linear", "coefficient": 0.0, "unit": "1/s" }
+    }
+  },
+  "duration_s": 10,
+  "grids_hz": [120],
+  "columns": ["time_s", "angle_rad", "velocity_rad_s", "energy_j"],
+  "reference": {
+    "kind": "closed_form",
+    "source": "harmonic oscillator: theta = theta0 cos(w t) + (omega0 / w) sin(w t), w = sqrt(g/L); energy m L^2 (omega^2 + (g/L) theta^2) / 2 stays at its initial value",
+    "bound": { "angle_rad": 1e-13, "velocity_rad_s": 1e-13, "energy_j": 1e-15 },
+    "bound_basis": "float64 rounding of the formula"
+  },
+  "tolerances": { "angle_rad": 1e-5, "velocity_rad_s": 1e-4, "energy_j": 1e-7 }
+}

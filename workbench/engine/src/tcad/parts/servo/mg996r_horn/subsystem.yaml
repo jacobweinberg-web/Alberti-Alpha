@@ -1,0 +1,52 @@
+schema: tcad/subsystem@0
+id: mg996r_horn
+name: Round disc horn for MG996R servos (25-tooth)
+purpose:
+  "Carries the servo's turn to an arm: slides onto the spline, held by its centre screw; the arm
+  screws to its four holes."
+bought:
+  catalog: servo/mg996r_horn
+  datasheet: http://www.towerpro.com.tw/product/mg996r/
+  notes:
+    "Comes in the bag with the servo. Bolt it to the servo's `output` with its `hub` and a centre
+    screw (`fasten: { screw: M3 }`), then bolt the arm to its `arms` with M2 screws."
+  unconfirmed:
+    - "every size: drawn from typical 25-tooth disc horns"
+    - the weight (2.5 g)
+    - 25 teeth, the usual spline for this size of servo
+source: model.py
+material:
+  name: Nylon
+  density_g_cm3: 1.738
+  made: buy
+interfaces:
+  - type: mechanical_mount
+    id: hub
+    face: hub
+    spline_teeth: 25
+    bolt_pattern:
+      hole_diameter_mm: 3.4
+      holes: screw_hole
+      positions_mm:
+        - - 0
+          - 0
+          - 4
+  - type: mechanical_mount
+    id: arms
+    face: arms
+    bolt_pattern:
+      hole_diameter_mm: 1.8
+      holes: arm_holes
+      positions_mm:
+        - - 10
+          - 0
+          - 6
+        - - -10
+          - 0
+          - 6
+        - - 0
+          - 10
+          - 6
+        - - 0
+          - -10
+          - 6

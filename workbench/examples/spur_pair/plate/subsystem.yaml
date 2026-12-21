@@ -1,0 +1,14 @@
+schema: tcad/subsystem@0
+id: plate
+name: Layout plate
+purpose: Layout plate
+source: model.py
+material:
+  name: PLA
+  density_g_cm3: 1.24
+risk:
+  rating: 2
+  why: Unpowered layout model only
+difficulty:
+  rating: 3
+  why: Tooth fit needs inspection

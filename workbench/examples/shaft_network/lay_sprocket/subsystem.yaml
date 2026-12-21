@@ -1,0 +1,16 @@
+schema: tcad/subsystem@0
+id: lay_sprocket
+name: Layshaft sprocket
+purpose: Supply the chain from the geared shaft
+source: model.py
+material:
+  name: PLA
+  density_g_cm3: 1.24
+placement:
+  translate_mm: [13.5, -22.016235249636, 9.5]
+risk:
+  rating: 2
+  why: Moving parts and pinch points
+difficulty:
+  rating: 3
+  why: Check support, alignment and running clearances

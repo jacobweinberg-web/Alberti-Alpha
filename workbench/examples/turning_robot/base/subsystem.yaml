@@ -1,0 +1,8 @@
+schema: tcad/subsystem@0
+id: base
+name: Tiered plinth
+purpose: Carries the head to a broad circular foot and guides its split post through a round bearing with a recessed keeper ledge and a travel stop.
+source: model.py
+material: { name: PLA, density_g_cm3: 1.24, made: print }
+risk: { rating: 2, why: A broken ledge could let the base drop onto a desk or scratch a hand. }
+difficulty: { rating: 3, why: The round bearing must align with the catch ledge and arc slot. }

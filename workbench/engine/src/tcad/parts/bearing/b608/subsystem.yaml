@@ -1,0 +1,15 @@
+schema: tcad/subsystem@0
+id: b608
+name: 608 ball bearing (8 x 22 x 7 mm)
+purpose: "Lets an 8 mm shaft turn smoothly in a housing: skateboard-wheel size."
+bought:
+  catalog: bearing/b608
+  datasheet: https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Miniature%20Ball%20Bearings.pdf
+  notes:
+    "Dynamic load rating 3300 N, static 1370 N (NSK). A printed seat for the outer ring is usually
+    drawn 0.1 to 0.2 mm under 22 mm for a press fit: print a test ring first."
+source: model.py
+material:
+  name: Chrome steel
+  density_g_cm3: 5.2402
+  made: buy

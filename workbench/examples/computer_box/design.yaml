@@ -1,0 +1,25 @@
+schema: tcad/design@0
+id: computer_box
+name: Controller with a position indicator
+purpose: Test a controller program by turning a pointer through a quarter turn.
+mounted: a bench clamp on the controller housing
+budgets: { mass_g: 100 }
+simulation_controller:
+  version: 1
+  box: computer
+  joint: pointer_turn
+  ticks: 180
+  states:
+    - { target: 75, when: at_least, value: 65, next: 1 }
+    - { target: 75, when: after_ticks, value: 20, next: 2 }
+    - { target: 10, when: at_most, value: 15, next: 0 }
+subsystems: [computer, pointer]
+connections:
+  - id: pointer_turn
+    put: pointer/face:hub
+    onto: computer/face:top
+    hinge:
+      at_mm: [0, 0, 20]
+      axis: [0, 0, 1]
+      range_deg: [0, 90]
+      drive: { name: Simulated position servo, torque_n_mm: 30, speed_deg_s: 180 }

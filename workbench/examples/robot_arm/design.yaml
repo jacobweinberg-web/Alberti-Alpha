@@ -1,0 +1,69 @@
+schema: tcad/design@0
+id: robot_arm
+name: Desk arm that lifts a cup
+purpose: Lift an espresso cup off the desk and keep it level while holding it up.
+
+requirements:
+  - id: REQ-MASS
+    statement: The arm with its cup weighs at most 200 g
+    metric: mass_g
+    max: 200
+  - id: REQ-LIFT
+    statement: Raise the centre of a cup weighing at least 50 g by 40 mm within 0.5 s.
+    metric: peak_lift_mm
+    min: 40
+    scenario: { piece: cup, min_mass_g: 50, within_s: 0.5 }
+
+  # Example acceptance criteria for a separate lift-and-hold command.
+  - id: REQ-HOLD
+    statement: Hold the cup at least 40 mm above its start from 0.5 to 1.5 s with limited cup and base tilt.
+    metric: held_lift_mm
+    min: 40
+    scenario:
+      piece: cup
+      min_mass_g: 50
+      within_s: 0.5
+      hold_s: 1
+      max_tilt_deg: 5
+      max_base_tilt_deg: 2
+
+budgets:
+  mass_g: 200
+
+subsystems:
+  - base
+  - shoulder
+  - upper_arm
+  - forearm
+  - cup
+
+connections:
+  # Four M3 screws go down through the shoulder's foot and screw into pilot holes in the base.
+  - id: shoulder_on_base
+    a: base.top_mount
+    b: shoulder.foot_mount
+    fasten: { screw: M3 }
+  # A servo in the shoulder lifts the whole arm; positive raises it. A 5 g micro servo gives
+  # about 0.6 kg cm at 4.8 V and turns 60 degrees in 0.1 s. It is too weak on purpose: see README.md.
+  - id: shoulder
+    put: upper_arm/face:hub
+    onto: shoulder/face:arm_side
+    offset_mm: [0, 0, 21]
+    hinge:
+      at_mm: [0, -11, 54]
+      axis: [0, -1, 0]
+      range_deg: [-20, 90]
+      drive: { name: 5 g micro servo, torque_n_mm: 59, speed_deg_s: 600 }
+  # No motor at the elbow: the forearm swings freely.
+  - id: elbow
+    put: forearm/face:hub
+    onto: upper_arm/face:elbow_side
+    offset_mm: [35, 0, 0]
+    hinge:
+      at_mm: [70, 6, 0]
+      axis: [0, -1, 0]
+      range_deg: [-60, 90]
+      hold: free
+  - id: cup_on_forearm
+    put: cup
+    onto: forearm/face:cup_pad

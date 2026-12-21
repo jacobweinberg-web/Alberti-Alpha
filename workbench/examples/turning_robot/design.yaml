@@ -1,0 +1,44 @@
+schema: tcad/design@0
+id: turning_robot
+name: Pip the desk robot
+purpose: >
+  Friendly retro PLA desktop robot for hand turning, carrying only its own weight with zero payload.
+  Closed size at most 76 x 64 x 80 mm. Turn the head 60 degrees each way on a vertical
+  12 mm post. Seat it on the raised shoulder of a broad freestanding base. A key in an arc slot
+  limits travel. Two split hooks catch the underside ledge when lifted. Print separately and push
+  the post down until both hooks expand. Check them from underneath and carry by the base.
+budgets: { envelope_mm: [76, 64, 80] }
+requirements:
+  - { id: REQ-X, statement: Closed width in mm, metric: envelope_x_mm, max: 76 }
+  - { id: REQ-Y, statement: Closed depth in mm, metric: envelope_y_mm, max: 64 }
+  - { id: REQ-Z, statement: Closed height in mm, metric: envelope_z_mm, max: 80 }
+  - {
+      id: REQ-POST,
+      statement: Central 12 mm round post,
+      metric: post_diameter_mm,
+      min: 12,
+      max: 12,
+    }
+  - {
+      id: REQ-BORE,
+      statement: 12.8 mm through bore with 0.4 mm radial running clearance,
+      metric: through_clearance_mm,
+      min: 12.8,
+    }
+subsystems: [base, head]
+connections:
+  - id: neck
+    put: head/face:seat
+    onto: base/face:shoulder
+    hinge:
+      at_mm: [0, 0, 26]
+      axis: [0, 0, 1]
+      range_deg: [-60, 60]
+      max_axial_play_mm: 0.6
+      hold: free
+      friction_n_mm: 2
+      damping_n_mm_s_per_rad: 0
+# Synthetic hand turns and dry hinge resistance, not measured on a print.
+simulation_torques:
+  - { piece: head, torque_n_mm: [0, 0, 6], start_s: 0, duration_s: 0.4 }
+  - { piece: head, torque_n_mm: [0, 0, -6], start_s: 0.5, duration_s: 0.5 }

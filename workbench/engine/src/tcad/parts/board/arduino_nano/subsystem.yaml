@@ -1,0 +1,41 @@
+schema: tcad/subsystem@0
+id: arduino_nano
+name: Arduino Nano
+purpose:
+  "A small board that runs a program: reads buttons and sensors, drives servos and LEDs. Powered
+  by USB or 7 to 12 V on VIN."
+bought:
+  catalog: board/arduino_nano
+  datasheet: https://docs.arduino.cc/resources/datasheets/A000005-datasheet.pdf
+  voltage_v: 5
+  notes:
+    "Runs at 5 V. Never power a servo from its 5 V pin: give motors their own supply and join the
+    grounds. The 1.8 mm holes take screws smaller than tcad's (M2 and up)."
+  unconfirmed:
+    - the holes centred on the board
+    - the height of the parts on top (drawn as one 4 mm block)
+source: model.py
+material:
+  name: Circuit board
+  density_g_cm3: 1.8446
+  made: buy
+interfaces:
+  - type: mechanical_mount
+    id: mount
+    face: mount
+    bolt_pattern:
+      hole_diameter_mm: 1.8
+      holes: mount_holes
+      positions_mm:
+        - - -20.32
+          - -7.62
+          - 0
+        - - -20.32
+          - 7.62
+          - 0
+        - - 20.32
+          - -7.62
+          - 0
+        - - 20.32
+          - 7.62
+          - 0

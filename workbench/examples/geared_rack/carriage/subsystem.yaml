@@ -1,0 +1,12 @@
+schema: tcad/subsystem@0
+id: carriage
+name: Moving shaft bridge
+purpose: Carry the two shaft axes at a fixed spacing above the rack.
+source: model.py
+material: { name: PLA, density_g_cm3: 1.24 }
+risk:
+  rating: 2
+  why: Moving carriage presents a pinch point
+difficulty:
+  rating: 3
+  why: Shaft alignment and guide clearance need inspection

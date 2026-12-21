@@ -1,0 +1,12 @@
+schema: tcad/subsystem@0
+id: head
+name: Pip
+purpose: Hand turned smiling face with raised brow and dial ears. The integral post snaps through the base and a key limits rotation.
+source: model.py
+material: { name: PLA, density_g_cm3: 1.24, made: print }
+risk: { rating: 2, why: A broken hook could scratch a fingertip during assembly. }
+difficulty:
+  {
+    rating: 4,
+    why: Two compliant arms must spring through the bearing while leaving space to turn.,
+  }

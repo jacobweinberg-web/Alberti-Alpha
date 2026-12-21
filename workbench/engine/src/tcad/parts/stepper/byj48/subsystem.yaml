@@ -1,0 +1,39 @@
+schema: tcad/subsystem@0
+id: byj48
+name: 28BYJ-48 5 V geared stepper
+purpose:
+  "Turns its flatted 5 mm shaft slowly in small steps from a ULN2003 driver: for dials, blinds
+  and slow pointers."
+bought:
+  catalog: stepper/byj48
+  datasheet: https://cdn-shop.adafruit.com/datasheets/28byj48dimension.jpg
+  torque_n_mm: 29.4
+  voltage_v: 5
+  current_a: 0.1
+  gearbox_ratio: 64
+  notes:
+    "Kiatronics sheet for the 1/64 version: pull-in torque 29.4 N mm (300 g cm), 50 ohm per phase,
+    so about 0.1 A at 5 V. A 1/16 version also sells under this name with half the torque: check the ratio."
+  unconfirmed:
+    - the weight (35 g)
+    - the tab thickness (0.8 mm)
+    - how deep the wire box goes (17 mm)
+source: model.py
+material:
+  name: Steel and plastic
+  density_g_cm3: 2.716
+  made: buy
+interfaces:
+  - type: mechanical_mount
+    id: mount
+    face: mount
+    bolt_pattern:
+      hole_diameter_mm: 4.2
+      holes: mount_holes
+      positions_mm:
+        - - -17.5
+          - 0
+          - 0
+        - - 17.5
+          - 0
+          - 0

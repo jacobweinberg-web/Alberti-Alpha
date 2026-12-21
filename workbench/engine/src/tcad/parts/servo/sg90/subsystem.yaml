@@ -1,0 +1,49 @@
+schema: tcad/subsystem@0
+id: sg90
+name: TowerPro SG90 micro servo
+purpose: "Turns its output spline to a set angle: about 180 degrees of travel, for light arms and flaps."
+bought:
+  catalog: servo/sg90
+  datasheet: http://www.towerpro.com.tw/product/sg90-7/
+  torque_n_mm: 176.5
+  speed_deg_s: 600
+  voltage_v: 4.8
+  notes:
+    "Torque and speed at 4.8 V, at stall: hold well under it. A second TowerPro sheet gives 0.12
+    s per 60 degrees and a 22.2 x 11.8 mm case. The maker gives no stall current (about 0.5 to 2 A by
+    their own reply)."
+  unconfirmed:
+    - the mounting holes (2.2 mm, centred in each tab, 27.5 mm apart)
+    - where the output spline sits (centred over the gear boss, 5.25 mm from the case centre)
+    - the case top (22.5 mm) and tab thickness (2.5 mm)
+    - the spline diameter (4.8 mm) and its centre screw hole (M2, 4 mm deep)
+source: model.py
+material:
+  name: Plastic case, nylon gears
+  density_g_cm3: 1.2707
+  made: buy
+interfaces:
+  - type: mechanical_mount
+    id: mount
+    face: mount
+    bolt_pattern:
+      hole_diameter_mm: 2.2
+      holes: mount_holes
+      positions_mm:
+        - - -13.75
+          - 0
+          - 17
+        - - 13.75
+          - 0
+          - 17
+  - type: mechanical_mount
+    id: output
+    face: output
+    spline_teeth: 21
+    bolt_pattern:
+      hole_diameter_mm: 1.6
+      holes: screw_hole
+      positions_mm:
+        - - 5.25
+          - 0
+          - 30.3

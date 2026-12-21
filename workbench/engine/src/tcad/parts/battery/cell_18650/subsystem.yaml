@@ -1,0 +1,17 @@
+schema: tcad/subsystem@0
+id: cell_18650
+name: 18650 lithium-ion cell
+purpose: "Stores power: 3.6 V and about 3200 mAh in one cell."
+bought:
+  catalog: battery/cell_18650
+  datasheet: https://files.batteryjunction.com/frontend/files/Panasonic-NCR18650B.pdf
+  voltage_v: 3.6
+  notes:
+    "Panasonic NCR18650B: 3.6 V nominal, 4.2 V full, 3200 mAh minimum. Other makes run 18.3 to 18.5
+    mm by 64.9 to 65.3 mm and 43.5 to 48.5 g. A bare lithium cell needs a protected holder and a proper
+    charger: a short can start a fire."
+source: model.py
+material:
+  name: Steel can, lithium-ion
+  density_g_cm3: 2.7631
+  made: buy

@@ -1,0 +1,6 @@
+schema: tcad/design@0
+id: monkey_statue
+name: Seated monkey statue
+
+subsystems:
+  - monkey

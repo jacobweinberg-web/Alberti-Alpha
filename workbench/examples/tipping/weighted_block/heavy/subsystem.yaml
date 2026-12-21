@@ -1,0 +1,8 @@
+schema: tcad/subsystem@0
+id: heavy
+name: Solid steel half
+purpose: Shift the mass centre toward the positive Y edge.
+source: model.py
+material: { name: Steel, density_g_cm3: 7.85, made: workshop }
+risk: { rating: 5, why: The falling block could injure a hand. }
+difficulty: { rating: 1, why: A rectangular solid. }

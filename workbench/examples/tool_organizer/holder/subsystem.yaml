@@ -1,0 +1,8 @@
+schema: tcad/subsystem@0
+id: holder
+name: Tool holder
+purpose: A flat 58 x 38 x 21 mm block with three 8.6 mm front sockets and three 12.6 mm rear sockets.
+source: model.py
+material: { name: PLA, density_g_cm3: 1.24 }
+risk: { rating: 4, why: "A tool could fall and bruise a hand if the block tips or splits." }
+difficulty: { rating: 1, why: "A block with two regular rows of round holes." }

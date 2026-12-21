@@ -1,0 +1,13 @@
+schema: tcad/subsystem@0
+id: rack
+name: Fixed rack
+purpose: Stationary module 1 straight teeth engage the 36 tooth wheel.
+placement: { translate_mm: [13.5, -18, 4] }
+source: model.py
+material: { name: PLA, density_g_cm3: 1.24 }
+risk:
+  rating: 2
+  why: Tooth engagement presents a pinch point
+difficulty:
+  rating: 3
+  why: Output seating and alignment need inspection

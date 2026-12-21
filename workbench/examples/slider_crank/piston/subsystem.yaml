@@ -1,0 +1,14 @@
+schema: tcad/subsystem@0
+id: piston
+name: Crosshead
+purpose: Guide the wrist pin in a straight line
+source: model.py
+material:
+  name: PLA
+  density_g_cm3: 1.24
+risk:
+  rating: 2
+  why: Moving gears, pins and pinch points
+difficulty:
+  rating: 3
+  why: Check running fits, pin alignment and retention

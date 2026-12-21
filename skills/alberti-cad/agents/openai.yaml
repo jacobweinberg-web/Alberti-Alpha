@@ -1,0 +1,4 @@
+interface:
+  display_name: "Alberti CAD"
+  short_description: "Build, inspect and repair mechanical CAD assemblies"
+  default_prompt: "Use $alberti-cad to inspect this mechanism, fix the geometry and verify the original requirements."

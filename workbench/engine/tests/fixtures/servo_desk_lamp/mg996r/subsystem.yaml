@@ -1,0 +1,48 @@
+schema: tcad/subsystem@0
+id: mg996r
+name: TowerPro MG996R servo
+purpose:
+  Turns its output spline to a set angle with about five times an SG90's torque, for arms that
+  lift.
+bought:
+  catalog: servo/mg996r
+  datasheet: http://www.towerpro.com.tw/product/mg996r/
+  torque_n_mm: 921.8
+  speed_deg_s: 315.8
+  voltage_v: 4.8
+  current_a: 1.4
+  notes:
+    "Torque and speed at 4.8 V, at stall; at 6 V it gives 1079 N mm and 0.15 s per 60 degrees. A
+    second TowerPro sheet says stall draws 2.5 A at 6 V: size the supply for that."
+  unconfirmed:
+    - the mounting holes (4.5 mm, two per tab 10 mm apart, centred in each tab)
+    - where the output spline sits (centred over the gear boss, 10.45 mm from the case centre)
+    - the case top (35 mm) and tab thickness (2.5 mm)
+    - the spline diameter (5.8 mm)
+source: model.py
+material:
+  name: Plastic case, metal gears
+  density_g_cm3: 1.8392
+  made: buy
+interfaces:
+  - type: mechanical_mount
+    id: mount
+    face: mount
+    bolt_pattern:
+      hole_diameter_mm: 4.5
+      holes: mount_holes
+      positions_mm:
+        - - -23.725
+          - -5.0
+          - 26.8
+        - - -23.725
+          - 5.0
+          - 26.8
+        - - 23.725
+          - -5.0
+          - 26.8
+        - - 23.725
+          - 5.0
+          - 26.8
+risk: { rating: 4, why: Arm may pinch fingers. }
+difficulty: { rating: 1, why: Bought complete. }

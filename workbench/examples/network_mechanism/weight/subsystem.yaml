@@ -1,0 +1,15 @@
+schema: tcad/subsystem@0
+id: weight
+name: Steel test weight
+purpose: Add a known gravity load to the moving platform
+source: model.py
+material:
+  name: Steel
+  density_g_cm3: 7.85
+  made: workshop
+risk:
+  rating: 2
+  why: Pinch points at the moving outputs
+difficulty:
+  rating: 3
+  why: Check shaft fit, restraint and running clearance

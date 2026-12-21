@@ -1,0 +1,10 @@
+schema: tcad/subsystem@0
+id: box
+name: Box
+purpose: "The body: carries the lid's hinge and the clasp."
+risk: { rating: 1, why: "a keepsake box; a break loses nothing but the box" }
+difficulty: { rating: 2, why: "a box with hinge knuckles and a clasp" }
+source: model.py
+material:
+  name: PLA
+  density_g_cm3: 1.24

@@ -1,0 +1,7 @@
+schema: tcad/subsystem@0
+id: monkey
+name: Seated monkey on a plinth
+source: model.py
+material:
+  name: Bronze CuSn8
+  density_g_cm3: 8.80

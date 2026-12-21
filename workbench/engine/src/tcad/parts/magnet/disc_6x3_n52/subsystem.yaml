@@ -1,0 +1,20 @@
+schema: tcad/subsystem@0
+id: disc_6x3_n52
+name: Neodymium disc magnet 1/4 x 1/8 inch (6.35 x 3.175 mm), N52
+purpose:
+  "Holds a lid, door or piece in place: pulls about 12.7 N (1.3 kg) straight off a thick steel
+  plate."
+bought:
+  catalog: magnet/disc_6x3_n52
+  datasheet: https://www.kjmagnetics.com/d42-n52-neodymium-disc-magnet
+  notes:
+    K&J D42-N52. Pull is for a thick steel plate, face to face; against another magnet or through
+    a printed wall it pulls much less. Mass is the N42 version's, 0.754 g. No maker lists an exact 6 x
+    3 mm N52.
+  unconfirmed:
+    - the pull force, read from K&J's listing in a search index because their page refused the request
+source: model.py
+material:
+  name: Nickel-plated NdFeB
+  density_g_cm3: 7.459
+  made: buy

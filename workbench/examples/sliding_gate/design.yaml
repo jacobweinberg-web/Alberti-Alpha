@@ -1,0 +1,65 @@
+schema: tcad/design@0
+id: sliding_gate
+name: Sliding dispenser gate
+purpose: Dispense through two aligned apertures with a captive sliding lid.
+subsystems:
+  - base
+  - gate
+requirements:
+  - id: REQ-x
+    statement: Limit assembly overall x
+    metric: operating_envelope_x_mm
+    max: 90
+  - id: REQ-y
+    statement: Limit assembly overall y
+    metric: operating_envelope_y_mm
+    max: 45
+  - id: REQ-z
+    statement: Limit assembly overall z
+    metric: operating_envelope_z_mm
+    max: 22
+  - id: REQ-gate
+    statement: Pass the gauge when open and cover the outlet when closed.
+    metric: gate_error_mm3
+    max: 0
+    gate:
+      joint: travel
+      closed_mm: 0
+      open_mm: 20
+      axis: z
+      center_mm:
+        - 0
+        - 0
+        - 5.5
+      hole_diameter_mm: 16
+      gauge_diameter_mm: 15
+      margin_mm: 2
+      thickness_mm: 3
+connections:
+  - id: travel
+    put: gate/face:under
+    onto: base/face:land
+    slide:
+      axis:
+        - 1
+        - 0
+        - 0
+      range_mm:
+        - 0
+        - 20
+      hold: free
+      running_clearance_mm: 0.4
+      retention:
+        pull_axis:
+          - 0
+          - 0
+          - 1
+        max_play_mm: 0.6
+    put_at_mm:
+      - 0
+      - 0
+      - -1.5
+    onto_at_mm:
+      - 0
+      - 0
+      - 4

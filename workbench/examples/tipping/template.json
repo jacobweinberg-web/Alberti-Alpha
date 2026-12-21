@@ -1,0 +1,106 @@
+{
+  "session": "",
+  "source": null,
+  "base": {
+    "width_mm": null,
+    "depth_mm": null,
+    "height_mm": null,
+    "mass_g": null,
+    "material_finish": ""
+  },
+  "load": {
+    "width_mm": null,
+    "depth_mm": null,
+    "height_mm": null,
+    "mass_g": null,
+    "material_finish": ""
+  },
+  "table": "",
+  "instruments": "",
+  "trials": [
+    {
+      "id": 1,
+      "target_mm": -3,
+      "overhang_mm": null,
+      "peak_deg": null,
+      "clip": ""
+    },
+    {
+      "id": 2,
+      "target_mm": 3,
+      "overhang_mm": null,
+      "peak_deg": null,
+      "clip": ""
+    },
+    {
+      "id": 3,
+      "target_mm": 3,
+      "overhang_mm": null,
+      "peak_deg": null,
+      "clip": ""
+    },
+    {
+      "id": 4,
+      "target_mm": -3,
+      "overhang_mm": null,
+      "peak_deg": null,
+      "clip": ""
+    },
+    {
+      "id": 5,
+      "target_mm": -3,
+      "overhang_mm": null,
+      "peak_deg": null,
+      "clip": ""
+    },
+    {
+      "id": 6,
+      "target_mm": 3,
+      "overhang_mm": null,
+      "peak_deg": null,
+      "clip": ""
+    },
+    {
+      "id": 7,
+      "target_mm": 1,
+      "overhang_mm": null,
+      "peak_deg": null,
+      "clip": ""
+    },
+    {
+      "id": 8,
+      "target_mm": -1,
+      "overhang_mm": null,
+      "peak_deg": null,
+      "clip": ""
+    },
+    {
+      "id": 9,
+      "target_mm": -1,
+      "overhang_mm": null,
+      "peak_deg": null,
+      "clip": ""
+    },
+    {
+      "id": 10,
+      "target_mm": 1,
+      "overhang_mm": null,
+      "peak_deg": null,
+      "clip": ""
+    },
+    {
+      "id": 11,
+      "target_mm": 1,
+      "overhang_mm": null,
+      "peak_deg": null,
+      "clip": ""
+    },
+    {
+      "id": 12,
+      "target_mm": -1,
+      "overhang_mm": null,
+      "peak_deg": null,
+      "clip": ""
+    }
+  ]
+}

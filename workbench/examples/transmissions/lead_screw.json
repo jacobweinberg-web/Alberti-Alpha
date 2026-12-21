@@ -1,0 +1,15 @@
+{
+  "kind": "lead_screw",
+  "diameter_mm": 10,
+  "length_mm": 60,
+  "lead_mm": 4,
+  "travel_mm": 40,
+  "hand": "right",
+  "backlash_mm": 0.1,
+  "drive": {
+    "no_load_rpm": 240,
+    "stall_n_mm": 30,
+    "load_n_mm": 0,
+    "efficiency": 0.35
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "tcad.cantilever/1",
+  "length_mm": 200,
+  "width_mm": 20,
+  "height_mm": 10,
+  "tip_force_n": 500,
+  "young_modulus_mpa": 200000,
+  "yield_strength_mpa": 250,
+  "tangent_modulus_mpa": 2000,
+  "density_kg_m3": 7850
+}

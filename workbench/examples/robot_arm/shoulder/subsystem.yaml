@@ -1,0 +1,22 @@
+schema: tcad/subsystem@0
+id: shoulder
+name: Shoulder bracket
+purpose: Holds the servo and the upper arm's pivot, screwed to the base.
+risk: { rating: 3, why: "if it breaks the arm drops onto the desk" }
+difficulty: { rating: 3, why: "holds a servo: its pocket, screw holes and horn must line up" }
+source: model.py
+material:
+  name: PLA
+  density_g_cm3: 1.24
+interfaces:
+  - type: mechanical_mount
+    id: foot_mount
+    face: foot
+    bolt_pattern:
+      hole_diameter_mm: 3.4 # M3 clearance
+      holes: mount_holes
+      positions_mm:
+        - [-15, -8, 0]
+        - [15, -8, 0]
+        - [-15, 8, 0]
+        - [15, 8, 0]

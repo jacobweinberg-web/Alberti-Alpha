@@ -1,0 +1,26 @@
+{
+  "id": "underdamped",
+  "statement": "A 1 m pendulum is released at 0.15 rad from rest with linear drag of 0.25 1/s. Report the angle and angular velocity at every sample for 10 s, on each of three grids. The error against the exact solution must not grow as the step halves; the observed order of accuracy is reported.",
+  "equation": "theta'' = -(g/L) theta - c theta'",
+  "cases": {
+    "base": {
+      "length_m": 1.0,
+      "mass_kg": 1.0,
+      "gravity_m_s2": 9.81,
+      "angle_rad": 0.15,
+      "velocity_rad_s": 0.0,
+      "damping": { "model": "linear", "coefficient": 0.25, "unit": "1/s" }
+    }
+  },
+  "duration_s": 10,
+  "grids_hz": [60, 120, 240],
+  "columns": ["time_s", "angle_rad", "velocity_rad_s"],
+  "reference": {
+    "kind": "closed_form",
+    "source": "underdamped oscillator: theta = exp(-c t / 2) (theta0 cos(w t) + (omega0 + c theta0 / 2) sin(w t) / w), w = sqrt(g/L - c^2/4)",
+    "bound": { "angle_rad": 1e-13, "velocity_rad_s": 1e-13 },
+    "bound_basis": "float64 rounding of the formula"
+  },
+  "tolerances": { "angle_rad": 1e-5, "velocity_rad_s": 1e-4 },
+  "convergence": { "quantity": "angle_rad", "rounding_rad": 1e-12 }
+}

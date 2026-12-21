@@ -1,0 +1,14 @@
+schema: tcad/subsystem@0
+id: gate
+name: Gate
+purpose: Open or close the outlet
+risk:
+  rating: 1
+  why: Small hand-operated demonstration
+difficulty:
+  rating: 2
+  why: Sliding parts must fit
+source: model.py
+material:
+  name: PLA
+  density_g_cm3: 1.24

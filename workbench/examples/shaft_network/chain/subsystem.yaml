@@ -1,0 +1,17 @@
+schema: tcad/subsystem@0
+id: chain
+name: Chain path
+purpose: Show the stationary 46-pitch routing envelope
+source: model.py
+material:
+  name: PLA
+  density_g_cm3: 1.24
+placement:
+  translate_mm: [13.5, 0, 9.5]
+  rotate_deg: [0, 0, 90]
+risk:
+  rating: 2
+  why: Moving parts and pinch points
+difficulty:
+  rating: 3
+  why: Check support, alignment and running clearances

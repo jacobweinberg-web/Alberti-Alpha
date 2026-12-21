@@ -1,0 +1,33 @@
+schema: tcad/design@0
+id: planetary_train
+name: Planetary gear train
+purpose: Static tooth layout for inspection. Shafts, bearings and load capacity are
+  not modeled.
+subsystems:
+  - carrier
+  - sun
+  - ring
+  - planet_1
+  - planet_2
+  - planet_3
+gear_train:
+  module_mm: 1.0
+  face_mm: 5.0
+  bore_mm: 5.0
+  backlash_mm: 0.1
+  angle_deg: 0.0
+  drive:
+    no_load_rpm: 120.0
+    stall_n_mm: 30.0
+    load_n_mm: 54.0
+    efficiency: 0.9
+  bending: {}
+  kind: planetary
+  sun: 24
+  planet: 24
+  planets: 3
+requirements:
+  - id: REQ-MESH
+    statement: Verify the gear mesh through a loaded revolution
+    metric: loaded_gear_revolutions
+    min: 1

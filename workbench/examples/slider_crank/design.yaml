@@ -1,0 +1,74 @@
+schema: tcad/design@0
+id: slider_crank
+name: Geared slider crank
+purpose: Drive a 28 mm reciprocating stroke from a rotating crank and a pinned rod.
+subsystems:
+  - plate
+  - motor_gear
+  - lay_gear
+  - input_shaft
+  - spindle
+  - arm
+  - guide
+  - piston
+  - connecting_rod
+shaft_network:
+  input: motor
+  drive:
+    no_load_rpm: 120
+    stall_n_mm: 4
+    load_n_mm: 0
+    efficiency: 0.9
+  shafts:
+    - id: motor
+      center_mm: [-27, 0, 4.5]
+      pieces: [motor_gear, input_shaft]
+    - id: crank
+      center_mm: [0, 0, 4.5]
+      pieces: [lay_gear, spindle]
+  edges:
+    - kind: gear
+      source: motor
+      target: crank
+      driver: motor_gear
+      driven: lay_gear
+      module_mm: 1
+      driver_teeth: 18
+      driven_teeth: 36
+  couplings:
+    - shaft: crank
+      joint: crank_turn
+  linkages:
+    - crank: crank_turn
+      follower: stroke
+      rod: connecting_rod
+      crank_pin_mm: [14, 0, 18]
+      follower_pin_mm: [70, 0, 18]
+requirements:
+  - id: REQ-MESH
+    statement: Verify the gear mesh through a loaded revolution
+    metric: loaded_gear_revolutions
+    min: 1
+mounted: Plate fastened to a horizontal bench
+connections:
+  - id: crank_turn
+    put: arm/face:bottom
+    onto: spindle/face:seat
+    hinge:
+      at_mm: [0, 0, 10.5]
+      axis: [0, 0, 1]
+      range_deg: [-180, 180]
+      friction_n_mm: 0.2
+      damping_n_mm_s_per_rad: 0
+      hold: free
+  - id: stroke
+    put: piston/face:sole
+    onto: guide/face:bed
+    put_at_mm: [0, 0, 0]
+    onto_at_mm: [14, 0, 8]
+    slide:
+      axis: [1, 0, 0]
+      range_mm: [-28, 0]
+      friction_n: 0.12
+      damping_n_s_per_mm: 0.0005
+      hold: free

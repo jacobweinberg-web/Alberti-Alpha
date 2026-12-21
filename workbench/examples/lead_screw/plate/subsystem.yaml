@@ -1,0 +1,19 @@
+schema: tcad/subsystem@0
+id: plate
+name: Base plate
+purpose: Base plate
+source: model.py
+material:
+  name: PLA
+  density_g_cm3: 1.24
+risk:
+  rating: 2
+  why: Moving nut can pinch against the plate
+difficulty:
+  rating: 3
+  why: Thread geometry and alignment require inspection
+placement:
+  translate_mm:
+    - 0
+    - 0
+    - 1

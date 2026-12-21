@@ -1,0 +1,11 @@
+from tcad.loop_cad import part
+from tcad.transmission_specs import ChainSpec
+
+
+def build():
+    layout = ChainSpec(
+        kind="chain", driver_teeth=12, driven_teeth=24, pitch_mm=3.175,
+        center_mm=44.032470499272, face_mm=5, bore_mm=5, backlash_mm=0,
+        drive=dict(no_load_rpm=120, stall_n_mm=30, load_n_mm=0, efficiency=0.9),
+    )
+    return part(layout, "driven")

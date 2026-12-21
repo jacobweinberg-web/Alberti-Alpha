@@ -1,0 +1,24 @@
+schema: tcad/subsystem@0
+id: base_plate
+name: Base plate
+purpose: Mounts flat and takes the bracket's bolts.
+risk: { rating: 6, why: "if it breaks, what the bracket holds falls" }
+difficulty: { rating: 1, why: "a plate with bolt holes" }
+source: model.py
+material:
+  name: Aluminium 6061-T6
+  density_g_cm3: 2.70
+  made: workshop
+budgets:
+  mass_g: 80
+  envelope_mm: [80, 60, 6]
+interfaces:
+  - type: mechanical_mount
+    id: top_mount
+    face: top
+    bolt_pattern:
+      hole_diameter_mm: 4.2 # M5 tap drill
+      holes: mount_holes
+      positions_mm:
+        - [-20, 0, 6]
+        - [20, 0, 6]

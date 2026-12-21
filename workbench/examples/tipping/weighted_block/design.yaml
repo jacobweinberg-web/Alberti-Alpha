@@ -1,0 +1,12 @@
+schema: tcad/design@0
+id: weighted_block
+name: Bonded rocking block
+purpose: >
+  Compare opposite releases of one rigid block with a centred footprint
+  and an off-centre mass. Assume a perfect bond along the vertical seam,
+  with negligible adhesive mass and thickness.
+subsystems: [light, heavy]
+connections:
+  - id: bond
+    put: heavy/face:seam
+    onto: light/face:seam

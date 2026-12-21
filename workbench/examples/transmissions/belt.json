@@ -1,0 +1,16 @@
+{
+  "kind": "belt",
+  "driver_diameter_mm": 24,
+  "driven_diameter_mm": 48,
+  "thickness_mm": 2,
+  "center_mm": 72,
+  "face_mm": 8,
+  "bore_mm": 5,
+  "backlash_mm": 0.1,
+  "drive": {
+    "no_load_rpm": 120,
+    "stall_n_mm": 30,
+    "load_n_mm": 27,
+    "efficiency": 0.9
+  }
+}

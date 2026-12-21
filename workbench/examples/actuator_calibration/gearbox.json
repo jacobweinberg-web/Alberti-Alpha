@@ -1,0 +1,704 @@
+{
+  "source": "https://doi.org/10.17632/whj3wxhw8j.1",
+  "sha256": "850f8c7d01c1976d860a2649f40c6ad320c9793fd4f843de778ca8235a58a6df",
+  "author": "Ignacio Gutierrez",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "files": {
+    "3": "Gearbox variable conditions testing/Nextmon_GPS_3.txt",
+    "1": "Gearbox variable conditions testing/Nextmon_GPS_1.txt",
+    "2": "Gearbox variable conditions testing/Nextmon_GPS_2.txt",
+    "4": "Gearbox variable conditions testing/Nextmon_GPS_4.txt"
+  },
+  "sample_hz": 20480,
+  "rows_per_file": 204800,
+  "threshold_v": {
+    "tachometer": 2.5,
+    "encoder": 0.0,
+    "output": 0.0
+  },
+  "changes": "Unsigned rising edges per half second and complete tachometer period, assuming continuous 8192-row blocks.",
+  "limitations": "Direction unknown. Pulse scales inferred. Enc Out shaft location uncertain.",
+  "complete_intervals": {
+    "3": {
+      "periods": 244,
+      "elapsed_samples": 203602,
+      "encoder_histogram": {
+        "360": 244
+      },
+      "encoder_total_at_minus_plus_half_volt": [87840, 87840]
+    },
+    "1": {
+      "periods": 200,
+      "elapsed_samples": 204059,
+      "encoder_histogram": {
+        "360": 181,
+        "361": 10,
+        "359": 7,
+        "362": 2
+      },
+      "encoder_total_at_minus_plus_half_volt": [72007, 72007]
+    },
+    "2": {
+      "periods": 241,
+      "elapsed_samples": 204215,
+      "encoder_histogram": {
+        "360": 184,
+        "361": 29,
+        "359": 28
+      },
+      "encoder_total_at_minus_plus_half_volt": [86761, 86761]
+    },
+    "4": {
+      "periods": 188,
+      "elapsed_samples": 204562,
+      "encoder_histogram": {
+        "360": 151,
+        "361": 20,
+        "359": 17
+      },
+      "encoder_total_at_minus_plus_half_volt": [67683, 67683]
+    }
+  },
+  "windows": [
+    {
+      "id": "3-1",
+      "test": 3,
+      "duration_s": 0.5,
+      "encoder_counts": 4417,
+      "tachometer_counts": 12,
+      "output_counts": 512
+    },
+    {
+      "id": "3-2",
+      "test": 3,
+      "duration_s": 0.5,
+      "encoder_counts": 4418,
+      "tachometer_counts": 13,
+      "output_counts": 513
+    },
+    {
+      "id": "3-3",
+      "test": 3,
+      "duration_s": 0.5,
+      "encoder_counts": 4418,
+      "tachometer_counts": 12,
+      "output_counts": 512
+    },
+    {
+      "id": "3-4",
+      "test": 3,
+      "duration_s": 0.5,
+      "encoder_counts": 4417,
+      "tachometer_counts": 12,
+      "output_counts": 512
+    },
+    {
+      "id": "3-5",
+      "test": 3,
+      "duration_s": 0.5,
+      "encoder_counts": 4418,
+      "tachometer_counts": 12,
+      "output_counts": 513
+    },
+    {
+      "id": "3-6",
+      "test": 3,
+      "duration_s": 0.5,
+      "encoder_counts": 4418,
+      "tachometer_counts": 13,
+      "output_counts": 512
+    },
+    {
+      "id": "3-7",
+      "test": 3,
+      "duration_s": 0.5,
+      "encoder_counts": 4417,
+      "tachometer_counts": 12,
+      "output_counts": 513
+    },
+    {
+      "id": "3-8",
+      "test": 3,
+      "duration_s": 0.5,
+      "encoder_counts": 4418,
+      "tachometer_counts": 12,
+      "output_counts": 512
+    },
+    {
+      "id": "3-9",
+      "test": 3,
+      "duration_s": 0.5,
+      "encoder_counts": 4417,
+      "tachometer_counts": 13,
+      "output_counts": 513
+    },
+    {
+      "id": "3-10",
+      "test": 3,
+      "duration_s": 0.5,
+      "encoder_counts": 4418,
+      "tachometer_counts": 12,
+      "output_counts": 512
+    },
+    {
+      "id": "3-11",
+      "test": 3,
+      "duration_s": 0.5,
+      "encoder_counts": 4418,
+      "tachometer_counts": 12,
+      "output_counts": 513
+    },
+    {
+      "id": "3-12",
+      "test": 3,
+      "duration_s": 0.5,
+      "encoder_counts": 4418,
+      "tachometer_counts": 12,
+      "output_counts": 512
+    },
+    {
+      "id": "3-13",
+      "test": 3,
+      "duration_s": 0.5,
+      "encoder_counts": 4419,
+      "tachometer_counts": 13,
+      "output_counts": 513
+    },
+    {
+      "id": "3-14",
+      "test": 3,
+      "duration_s": 0.5,
+      "encoder_counts": 4417,
+      "tachometer_counts": 12,
+      "output_counts": 512
+    },
+    {
+      "id": "3-15",
+      "test": 3,
+      "duration_s": 0.5,
+      "encoder_counts": 4418,
+      "tachometer_counts": 12,
+      "output_counts": 513
+    },
+    {
+      "id": "3-16",
+      "test": 3,
+      "duration_s": 0.5,
+      "encoder_counts": 4418,
+      "tachometer_counts": 12,
+      "output_counts": 512
+    },
+    {
+      "id": "3-17",
+      "test": 3,
+      "duration_s": 0.5,
+      "encoder_counts": 4418,
+      "tachometer_counts": 13,
+      "output_counts": 513
+    },
+    {
+      "id": "3-18",
+      "test": 3,
+      "duration_s": 0.5,
+      "encoder_counts": 4418,
+      "tachometer_counts": 12,
+      "output_counts": 512
+    },
+    {
+      "id": "3-19",
+      "test": 3,
+      "duration_s": 0.5,
+      "encoder_counts": 4418,
+      "tachometer_counts": 12,
+      "output_counts": 513
+    },
+    {
+      "id": "3-20",
+      "test": 3,
+      "duration_s": 0.5,
+      "encoder_counts": 4418,
+      "tachometer_counts": 12,
+      "output_counts": 512
+    },
+    {
+      "id": "1-1",
+      "test": 1,
+      "duration_s": 0.5,
+      "encoder_counts": 2617,
+      "tachometer_counts": 7,
+      "output_counts": 304
+    },
+    {
+      "id": "1-2",
+      "test": 1,
+      "duration_s": 0.5,
+      "encoder_counts": 2769,
+      "tachometer_counts": 8,
+      "output_counts": 321
+    },
+    {
+      "id": "1-3",
+      "test": 1,
+      "duration_s": 0.5,
+      "encoder_counts": 2920,
+      "tachometer_counts": 8,
+      "output_counts": 339
+    },
+    {
+      "id": "1-4",
+      "test": 1,
+      "duration_s": 0.5,
+      "encoder_counts": 3071,
+      "tachometer_counts": 9,
+      "output_counts": 356
+    },
+    {
+      "id": "1-5",
+      "test": 1,
+      "duration_s": 0.5,
+      "encoder_counts": 3221,
+      "tachometer_counts": 9,
+      "output_counts": 374
+    },
+    {
+      "id": "1-6",
+      "test": 1,
+      "duration_s": 0.5,
+      "encoder_counts": 3373,
+      "tachometer_counts": 9,
+      "output_counts": 391
+    },
+    {
+      "id": "1-7",
+      "test": 1,
+      "duration_s": 0.5,
+      "encoder_counts": 3523,
+      "tachometer_counts": 10,
+      "output_counts": 409
+    },
+    {
+      "id": "1-8",
+      "test": 1,
+      "duration_s": 0.5,
+      "encoder_counts": 3674,
+      "tachometer_counts": 10,
+      "output_counts": 426
+    },
+    {
+      "id": "1-9",
+      "test": 1,
+      "duration_s": 0.5,
+      "encoder_counts": 3824,
+      "tachometer_counts": 11,
+      "output_counts": 443
+    },
+    {
+      "id": "1-10",
+      "test": 1,
+      "duration_s": 0.5,
+      "encoder_counts": 3976,
+      "tachometer_counts": 11,
+      "output_counts": 462
+    },
+    {
+      "id": "1-11",
+      "test": 1,
+      "duration_s": 0.5,
+      "encoder_counts": 4084,
+      "tachometer_counts": 11,
+      "output_counts": 473
+    },
+    {
+      "id": "1-12",
+      "test": 1,
+      "duration_s": 0.5,
+      "encoder_counts": 4080,
+      "tachometer_counts": 11,
+      "output_counts": 474
+    },
+    {
+      "id": "1-13",
+      "test": 1,
+      "duration_s": 0.5,
+      "encoder_counts": 4061,
+      "tachometer_counts": 12,
+      "output_counts": 471
+    },
+    {
+      "id": "1-14",
+      "test": 1,
+      "duration_s": 0.5,
+      "encoder_counts": 4032,
+      "tachometer_counts": 11,
+      "output_counts": 468
+    },
+    {
+      "id": "1-15",
+      "test": 1,
+      "duration_s": 0.5,
+      "encoder_counts": 3991,
+      "tachometer_counts": 11,
+      "output_counts": 462
+    },
+    {
+      "id": "1-16",
+      "test": 1,
+      "duration_s": 0.5,
+      "encoder_counts": 3939,
+      "tachometer_counts": 11,
+      "output_counts": 457
+    },
+    {
+      "id": "1-17",
+      "test": 1,
+      "duration_s": 0.5,
+      "encoder_counts": 3876,
+      "tachometer_counts": 11,
+      "output_counts": 450
+    },
+    {
+      "id": "1-18",
+      "test": 1,
+      "duration_s": 0.5,
+      "encoder_counts": 3803,
+      "tachometer_counts": 10,
+      "output_counts": 441
+    },
+    {
+      "id": "1-19",
+      "test": 1,
+      "duration_s": 0.5,
+      "encoder_counts": 3717,
+      "tachometer_counts": 10,
+      "output_counts": 431
+    },
+    {
+      "id": "1-20",
+      "test": 1,
+      "duration_s": 0.5,
+      "encoder_counts": 3651,
+      "tachometer_counts": 11,
+      "output_counts": 429
+    },
+    {
+      "id": "2-1",
+      "test": 2,
+      "duration_s": 0.5,
+      "encoder_counts": 3307,
+      "tachometer_counts": 9,
+      "output_counts": 384
+    },
+    {
+      "id": "2-2",
+      "test": 2,
+      "duration_s": 0.5,
+      "encoder_counts": 3935,
+      "tachometer_counts": 11,
+      "output_counts": 456
+    },
+    {
+      "id": "2-3",
+      "test": 2,
+      "duration_s": 0.5,
+      "encoder_counts": 4414,
+      "tachometer_counts": 13,
+      "output_counts": 512
+    },
+    {
+      "id": "2-4",
+      "test": 2,
+      "duration_s": 0.5,
+      "encoder_counts": 4417,
+      "tachometer_counts": 12,
+      "output_counts": 512
+    },
+    {
+      "id": "2-5",
+      "test": 2,
+      "duration_s": 0.5,
+      "encoder_counts": 4406,
+      "tachometer_counts": 12,
+      "output_counts": 511
+    },
+    {
+      "id": "2-6",
+      "test": 2,
+      "duration_s": 0.5,
+      "encoder_counts": 4405,
+      "tachometer_counts": 12,
+      "output_counts": 511
+    },
+    {
+      "id": "2-7",
+      "test": 2,
+      "duration_s": 0.5,
+      "encoder_counts": 4406,
+      "tachometer_counts": 13,
+      "output_counts": 511
+    },
+    {
+      "id": "2-8",
+      "test": 2,
+      "duration_s": 0.5,
+      "encoder_counts": 4405,
+      "tachometer_counts": 12,
+      "output_counts": 511
+    },
+    {
+      "id": "2-9",
+      "test": 2,
+      "duration_s": 0.5,
+      "encoder_counts": 4415,
+      "tachometer_counts": 12,
+      "output_counts": 512
+    },
+    {
+      "id": "2-10",
+      "test": 2,
+      "duration_s": 0.5,
+      "encoder_counts": 4430,
+      "tachometer_counts": 12,
+      "output_counts": 515
+    },
+    {
+      "id": "2-11",
+      "test": 2,
+      "duration_s": 0.5,
+      "encoder_counts": 4442,
+      "tachometer_counts": 13,
+      "output_counts": 515
+    },
+    {
+      "id": "2-12",
+      "test": 2,
+      "duration_s": 0.5,
+      "encoder_counts": 4443,
+      "tachometer_counts": 12,
+      "output_counts": 515
+    },
+    {
+      "id": "2-13",
+      "test": 2,
+      "duration_s": 0.5,
+      "encoder_counts": 4441,
+      "tachometer_counts": 12,
+      "output_counts": 515
+    },
+    {
+      "id": "2-14",
+      "test": 2,
+      "duration_s": 0.5,
+      "encoder_counts": 4442,
+      "tachometer_counts": 13,
+      "output_counts": 516
+    },
+    {
+      "id": "2-15",
+      "test": 2,
+      "duration_s": 0.5,
+      "encoder_counts": 4442,
+      "tachometer_counts": 12,
+      "output_counts": 515
+    },
+    {
+      "id": "2-16",
+      "test": 2,
+      "duration_s": 0.5,
+      "encoder_counts": 4442,
+      "tachometer_counts": 12,
+      "output_counts": 515
+    },
+    {
+      "id": "2-17",
+      "test": 2,
+      "duration_s": 0.5,
+      "encoder_counts": 4442,
+      "tachometer_counts": 13,
+      "output_counts": 515
+    },
+    {
+      "id": "2-18",
+      "test": 2,
+      "duration_s": 0.5,
+      "encoder_counts": 4442,
+      "tachometer_counts": 12,
+      "output_counts": 516
+    },
+    {
+      "id": "2-19",
+      "test": 2,
+      "duration_s": 0.5,
+      "encoder_counts": 4442,
+      "tachometer_counts": 12,
+      "output_counts": 515
+    },
+    {
+      "id": "2-20",
+      "test": 2,
+      "duration_s": 0.5,
+      "encoder_counts": 4442,
+      "tachometer_counts": 13,
+      "output_counts": 515
+    },
+    {
+      "id": "4-1",
+      "test": 4,
+      "duration_s": 0.5,
+      "encoder_counts": 2058,
+      "tachometer_counts": 6,
+      "output_counts": 239
+    },
+    {
+      "id": "4-2",
+      "test": 4,
+      "duration_s": 0.5,
+      "encoder_counts": 2399,
+      "tachometer_counts": 7,
+      "output_counts": 278
+    },
+    {
+      "id": "4-3",
+      "test": 4,
+      "duration_s": 0.5,
+      "encoder_counts": 2559,
+      "tachometer_counts": 7,
+      "output_counts": 297
+    },
+    {
+      "id": "4-4",
+      "test": 4,
+      "duration_s": 0.5,
+      "encoder_counts": 2699,
+      "tachometer_counts": 7,
+      "output_counts": 313
+    },
+    {
+      "id": "4-5",
+      "test": 4,
+      "duration_s": 0.5,
+      "encoder_counts": 2814,
+      "tachometer_counts": 8,
+      "output_counts": 326
+    },
+    {
+      "id": "4-6",
+      "test": 4,
+      "duration_s": 0.5,
+      "encoder_counts": 2946,
+      "tachometer_counts": 8,
+      "output_counts": 342
+    },
+    {
+      "id": "4-7",
+      "test": 4,
+      "duration_s": 0.5,
+      "encoder_counts": 3099,
+      "tachometer_counts": 9,
+      "output_counts": 359
+    },
+    {
+      "id": "4-8",
+      "test": 4,
+      "duration_s": 0.5,
+      "encoder_counts": 3250,
+      "tachometer_counts": 9,
+      "output_counts": 377
+    },
+    {
+      "id": "4-9",
+      "test": 4,
+      "duration_s": 0.5,
+      "encoder_counts": 3400,
+      "tachometer_counts": 10,
+      "output_counts": 394
+    },
+    {
+      "id": "4-10",
+      "test": 4,
+      "duration_s": 0.5,
+      "encoder_counts": 3557,
+      "tachometer_counts": 9,
+      "output_counts": 413
+    },
+    {
+      "id": "4-11",
+      "test": 4,
+      "duration_s": 0.5,
+      "encoder_counts": 3724,
+      "tachometer_counts": 11,
+      "output_counts": 432
+    },
+    {
+      "id": "4-12",
+      "test": 4,
+      "duration_s": 0.5,
+      "encoder_counts": 3885,
+      "tachometer_counts": 11,
+      "output_counts": 451
+    },
+    {
+      "id": "4-13",
+      "test": 4,
+      "duration_s": 0.5,
+      "encoder_counts": 4009,
+      "tachometer_counts": 11,
+      "output_counts": 465
+    },
+    {
+      "id": "4-14",
+      "test": 4,
+      "duration_s": 0.5,
+      "encoder_counts": 4015,
+      "tachometer_counts": 11,
+      "output_counts": 466
+    },
+    {
+      "id": "4-15",
+      "test": 4,
+      "duration_s": 0.5,
+      "encoder_counts": 3998,
+      "tachometer_counts": 11,
+      "output_counts": 463
+    },
+    {
+      "id": "4-16",
+      "test": 4,
+      "duration_s": 0.5,
+      "encoder_counts": 3969,
+      "tachometer_counts": 11,
+      "output_counts": 461
+    },
+    {
+      "id": "4-17",
+      "test": 4,
+      "duration_s": 0.5,
+      "encoder_counts": 3930,
+      "tachometer_counts": 11,
+      "output_counts": 456
+    },
+    {
+      "id": "4-18",
+      "test": 4,
+      "duration_s": 0.5,
+      "encoder_counts": 3880,
+      "tachometer_counts": 11,
+      "output_counts": 450
+    },
+    {
+      "id": "4-19",
+      "test": 4,
+      "duration_s": 0.5,
+      "encoder_counts": 3818,
+      "tachometer_counts": 10,
+      "output_counts": 443
+    },
+    {
+      "id": "4-20",
+      "test": 4,
+      "duration_s": 0.5,
+      "encoder_counts": 3746,
+      "tachometer_counts": 11,
+      "output_counts": 434
+    }
+  ]
+}

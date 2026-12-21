@@ -1,0 +1,18 @@
+schema: tcad/subsystem@0
+id: body
+name: Desk base
+purpose: An elongated freestanding foot under the head with an upright servo frame.
+source: model.py
+material: { name: PETG, density_g_cm3: 1.27 }
+risk: { rating: 4, why: A tipping lamp could bruise a hand. }
+difficulty: { rating: 3, why: Must fit servo case and ears. }
+interfaces:
+  - type: mechanical_mount
+    id: mount
+    face: mount
+    bolt_pattern:
+      {
+        hole_diameter_mm: 4.5,
+        holes: holes,
+        positions_mm: [[-23.725, 0, 50], [-23.725, 0, 60], [23.725, 0, 50], [23.725, 0, 60]],
+      }

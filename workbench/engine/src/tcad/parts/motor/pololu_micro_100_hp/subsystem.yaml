@@ -1,0 +1,38 @@
+schema: tcad/subsystem@0
+id: pololu_micro_100_hp
+name: Pololu 100:1 micro metal gearmotor HP 6V
+purpose: Spins its 3 mm D shaft at up to 310 rpm, for wheels and winches.
+bought:
+  catalog: motor/pololu_micro_100_hp
+  datasheet: https://www.pololu.com/product/1101/specs
+  torque_n_mm: 166.7
+  speed_rpm: 310
+  voltage_v: 6
+  current_a: 1.6
+  gearbox_ratio: 100.37
+  notes:
+    At 6 V. Stall torque and current are Pololu's extrapolation; never load it past 196 N mm (2 kg
+    cm) even for an instant, and run it well under stall. The M1.6 mounting holes take screws smaller
+    than tcad's (M2 and up).
+  unconfirmed:
+    - where the shaft sits on the 10 mm side (centred)
+    - how deep the M1.6 holes go (3 mm)
+source: model.py
+material:
+  name: Steel and brass
+  density_g_cm3: 3.2056
+  made: buy
+interfaces:
+  - type: mechanical_mount
+    id: mount
+    face: mount
+    bolt_pattern:
+      hole_diameter_mm: 1.25
+      holes: mount_holes
+      positions_mm:
+        - - -4.5
+          - 0
+          - 0
+        - - 4.5
+          - 0
+          - 0

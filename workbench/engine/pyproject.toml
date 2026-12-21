@@ -1,0 +1,35 @@
+[project]
+name = "tcad-engine"
+version = "0.0.1"
+description = "Design schema, stable entity IDs and the check pipeline for the vibe engineering workbench"
+requires-python = ">=3.11,<3.15"
+license = "MIT"
+dependencies = [
+  "build123d>=0.10,<0.14",
+  "pydantic>=2.7",
+  "pyyaml>=6",
+  "numpy>=2",
+  "scipy>=1.14",
+  "pillow>=10",
+]
+
+[project.scripts]
+tcad = "tcad.cli:main"
+
+[project.optional-dependencies]
+agent = ["mcp>=1.12,<2"]
+mesh = ["gmsh>=4.13,<5"]
+geometry = ["httpx>=0.28,<1", "mcp>=1.12,<2"]
+
+[dependency-groups]
+dev = ["mcp>=1.12,<2", "pytest>=8", "gmsh>=4.13,<5"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tcad", "src/alberti_physics", "src/alberti_bench"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

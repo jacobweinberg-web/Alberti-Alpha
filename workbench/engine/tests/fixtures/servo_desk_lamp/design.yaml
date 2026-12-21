@@ -1,0 +1,20 @@
+schema: tcad/design@0
+id: servo_desk_lamp
+name: Tilt desk lamp
+purpose: Lift a 60 g desk light at 120 mm reach from level to 65 degrees, on a wide foot extending under the head.
+requirements: []
+budgets: {}
+subsystems: [body, mg996r, arm]
+connections:
+  - { id: servo_mount, a: body.mount, b: mg996r.mount, fasten: { screw: M3, nut: true } }
+  - id: tilt
+    put: arm/face:horn
+    onto: mg996r/face:output
+    hinge:
+      {
+        about: mg996r/face:shaft,
+        axis: [0, 0, -1],
+        range_deg: [0, 65],
+        drive: { part: mg996r },
+        load: { mass_g: 60, at_mm: [120, 7, -12] },
+      }

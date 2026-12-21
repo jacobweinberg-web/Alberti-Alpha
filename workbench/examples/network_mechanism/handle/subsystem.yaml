@@ -1,0 +1,14 @@
+schema: tcad/subsystem@0
+id: handle
+name: Crank handle
+purpose: Apply a small resisting torque while showing crank rotation
+source: model.py
+material:
+  name: PLA
+  density_g_cm3: 1.24
+risk:
+  rating: 2
+  why: Pinch points at the moving outputs
+difficulty:
+  rating: 3
+  why: Check shaft fit, restraint and running clearance

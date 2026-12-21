@@ -1,0 +1,78 @@
+schema: tcad/design@0
+id: pin_clasp
+name: Pin clasp case
+purpose: Lock the closed lid with a removable pin through both front eyes.
+requirements:
+  - id: SIZE-x
+    metric: envelope_x_mm
+    statement: Closed size x
+    max: 76
+  - id: SIZE-y
+    metric: envelope_y_mm
+    statement: Closed size y
+    max: 60
+  - id: SIZE-z
+    metric: envelope_z_mm
+    statement: Closed size z
+    max: 28
+  - id: LOCK
+    statement: Insert a removable locking pin through both eyes to block lift.
+    metric: pin_lock_error_mm3
+    max: 0
+    pin_lock:
+      joint: lid_on_box
+      entry: +x
+      center_mm:
+        - 0
+        - -25
+        - 14
+      length_mm: 22
+      diameter_mm: 3
+      clearance_mm: 0.4
+      max_play_deg: 1
+  - id: STORE
+    statement: Insert a payload through the open top and close the lid.
+    metric: insertion_overlap_mm3
+    max: 0
+    insertion:
+      receiver: box
+      open_joint: lid_on_box
+      open_deg: 105
+      entry: +z
+      center_mm:
+        - 0
+        - 0
+        - 9
+      size_mm:
+        - 48
+        - 28
+        - 14
+      side_clearance_mm: 1
+      headroom_mm: 1
+budgets:
+  mass_g: 80
+subsystems:
+  - box
+  - lid
+connections:
+  - id: lid_on_box
+    put: lid/face:underside
+    onto: box/face:rim
+    hinge:
+      about: box/face:hinge_pin
+      axis:
+        - -1
+        - 0
+        - 0
+      range_deg:
+        - 0
+        - 105
+      hold: free
+    put_at_mm:
+      - 0
+      - 0
+      - 0
+    onto_at_mm:
+      - 0
+      - 0
+      - 18

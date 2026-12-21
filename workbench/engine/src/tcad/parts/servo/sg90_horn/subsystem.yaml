@@ -1,0 +1,46 @@
+schema: tcad/subsystem@0
+id: sg90_horn
+name: One-arm horn for SG90 micro servos (21-tooth)
+purpose:
+  "Carries the servo's turn to an arm: slides onto the spline, held by its centre screw; the arm
+  screws to its two holes."
+bought:
+  catalog: servo/sg90_horn
+  datasheet: https://docs.m5stack.com/en/accessory/SG90_Servo
+  notes:
+    "Comes in the bag with the servo. Bolt it to the servo's `output` with its `hub` and a centre
+    screw (`fasten: { screw: M2 }`), then bolt the arm to its `arms` with M2 screws."
+  unconfirmed:
+    - "every size: drawn from typical micro servo horns"
+    - the weight (0.5 g)
+    - 21 teeth, from M5Stack's SG90 listing
+source: model.py
+material:
+  name: Nylon
+  density_g_cm3: 1.51
+  made: buy
+interfaces:
+  - type: mechanical_mount
+    id: hub
+    face: hub
+    spline_teeth: 21
+    bolt_pattern:
+      hole_diameter_mm: 2.4
+      holes: screw_hole
+      positions_mm:
+        - - 0
+          - 0
+          - 2.8
+  - type: mechanical_mount
+    id: arms
+    face: arms
+    bolt_pattern:
+      hole_diameter_mm: 1.8
+      holes: arm_holes
+      positions_mm:
+        - - 10
+          - 0
+          - 4
+        - - 14
+          - 0
+          - 4

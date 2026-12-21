@@ -1,0 +1,132 @@
+schema: tcad/design@0
+id: network_mechanism
+name: Shared drive lift and crank
+purpose: Raise a steel block on a lead screw while turning a crank from the same motor.
+subsystems:
+  - plate
+  - motor_gear
+  - motor_pulley
+  - lay_gear
+  - screw
+  - belt
+  - crank_pulley
+  - spindle
+  - handle
+  - stop
+  - guide
+  - carrier
+  - weight
+shaft_network:
+  input: motor
+  drive:
+    no_load_rpm: 180
+    stall_n_mm: 2.2
+    load_n_mm: 0
+    efficiency: 0.9
+  shafts:
+    - id: motor
+      center_mm:
+        - -13.5
+        - -22.016235249636
+        - 9.5
+      pieces:
+        - motor_gear
+        - motor_pulley
+    - id: elevator
+      center_mm:
+        - 13.5
+        - -22.016235249636
+        - 9.5
+      pieces:
+        - lay_gear
+        - screw
+    - id: crank
+      center_mm:
+        - -13.5
+        - 22.016235249636
+        - 9.5
+      pieces:
+        - crank_pulley
+        - spindle
+  edges:
+    - kind: gear
+      source: motor
+      target: elevator
+      driver: motor_gear
+      driven: lay_gear
+      module_mm: 1
+      driver_teeth: 18
+      driven_teeth: 36
+    - kind: belt
+      path_piece: belt
+      source: motor
+      target: crank
+      driver: motor_pulley
+      driven: crank_pulley
+      driver_diameter_mm: 12
+      driven_diameter_mm: 24
+  branches: []
+  couplings:
+    - shaft: elevator
+      joint: lift
+      travel_mm_per_rad: -1.2732395447351628
+    - shaft: crank
+      joint: crank_turn
+requirements:
+  - id: REQ-MESH
+    statement: Verify the gear mesh through a loaded revolution
+    metric: loaded_gear_revolutions
+    min: 1
+mounted: Bench plate bolted to a horizontal fixture
+connections:
+  - id: lift
+    put: carrier/face:bottom
+    onto: stop/face:top
+    put_at_mm:
+      - 25
+      - 0
+      - 0
+    onto_at_mm:
+      - 0
+      - 0
+      - 4.25
+    slide:
+      axis:
+        - 0
+        - 0
+        - 1
+      range_mm:
+        - 0
+        - 24
+      friction_n: 0
+      damping_n_s_per_mm: 0
+      hold: free
+  - id: fastened_weight
+    put: weight/face:base
+    onto: carrier/face:deck
+    put_at_mm:
+      - 0
+      - 0
+      - -8
+    onto_at_mm:
+      - 19.5
+      - 0
+      - 5
+  - id: crank_turn
+    put: handle/face:seat
+    onto: spindle/face:top
+    hinge:
+      at_mm:
+        - 0
+        - 0
+        - 14
+      axis:
+        - 0
+        - 0
+        - 1
+      range_deg:
+        - -180
+        - 180
+      friction_n_mm: 0.8
+      damping_n_mm_s_per_rad: 0
+      hold: free

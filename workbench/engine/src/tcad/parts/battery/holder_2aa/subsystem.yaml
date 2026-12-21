@@ -1,0 +1,17 @@
+schema: tcad/subsystem@0
+id: holder_2aa
+name: 2 x AA battery holder (Keystone 2462)
+purpose: "Holds two AA cells in series: 3 V from alkaline cells."
+bought:
+  catalog: battery/holder_2aa
+  datasheet: https://www.keyelco.com/userAssets/file/K75p32.pdf
+  voltage_v: 3
+  notes: Keystone 2462 (PC pins) or 2463 (wire leads). Two 3.1 mm screw holes, one in each cell bay.
+  unconfirmed:
+    - the weight (10 g, without cells)
+    - where the two screw holes are, so they are not drawn
+source: model.py
+material:
+  name: Polypropylene
+  density_g_cm3: 0.3193
+  made: buy

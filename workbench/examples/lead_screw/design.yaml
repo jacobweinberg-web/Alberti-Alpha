@@ -1,0 +1,37 @@
+schema: tcad/design@0
+id: lead_screw
+name: Lead screw stage
+purpose: Preview single-start screw motion. The nut has a smooth clearance bore. The
+  anti-rotation guide, thrust bearings and thread engagement are assumed.
+mounted: Base plate clamped to a bench
+subsystems:
+  - plate
+  - screw
+  - nut
+transmission:
+  drive:
+    no_load_rpm: 240.0
+    stall_n_mm: 30.0
+    load_n_mm: 0.0
+    efficiency: 0.35
+  backlash_mm: 0.1
+  kind: lead_screw
+  diameter_mm: 10.0
+  length_mm: 60.0
+  lead_mm: 4.0
+  travel_mm: 40.0
+  hand: right
+  coupling:
+    joint: travel
+connections:
+  - id: travel
+    put: nut/face:seat
+    onto: plate
+    slide:
+      axis:
+        - 0
+        - 0
+        - 1
+      range_mm:
+        - 0
+        - 40.0

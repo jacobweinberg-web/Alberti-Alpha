@@ -1,0 +1,42 @@
+{
+  "protocol": "alberti.lift/4",
+  "step_hz": 240,
+  "max_steps": 14400,
+  "gravity_m_s2": 9.81,
+  "min_sweep_s": 0.4,
+  "controller": {
+    "drive_stiffness_rad_s": 30,
+    "free_damping_per_s": 1
+  },
+  "numerics": {
+    "chain_error_m": 1e-5,
+    "chain_erp": 0.46,
+    "free_base_erp": 0.8,
+    "free_base_error_m": 0,
+    "chain_pgs_iterations": 4,
+    "chain_substeps": 3,
+    "chain_min_hz": 1000,
+    "free_chain_min_hz": 2000,
+    "free_chain_small_steps": 4,
+    "slide_substeps": 4,
+    "overlap_m": 0.0001,
+    "allowed_linear_error_m": 0.0001,
+    "prediction_distance_m": 0.0005,
+    "solver_iterations": 8
+  },
+  "versions": {
+    "cad_inertia_version": 2,
+    "compound_collision_version": 3,
+    "scheduled_load_version": 6,
+    "controller_position_version": 2,
+    "joint_limit_version": 5,
+    "actuator_supply_version": 3,
+    "linear_drive_version": 1,
+    "payload_contact_version": 19,
+    "bearing_version": 1,
+    "coupled_inertia_version": 7,
+    "coordinate_frame_version": 1,
+    "backlash_version": 2,
+    "joint_resistance_version": 10
+  }
+}
