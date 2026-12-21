@@ -6,9 +6,17 @@ prepare STEP and STL files. You can inspect the result in 3D and point to anythi
 
 **Source alpha 0.1.0-alpha.1** · [Get started](#try-it-from-source) · [Bring an agent](#use-your-own-agent) · [Repair a robot](#can-your-agent-fix-pip) · [Browse designs](./workbench/examples/)
 
-[Download the source alpha](https://github.com/jacobweinberg-web/Alberti-Alpha/releases/tag/alberti-v0.1.0-alpha.1) · [Report a bug](https://github.com/jacobweinberg-web/Alberti-Alpha/issues/new/choose)
+[Watch the launch film](#launch-film) · [Download the source alpha](https://github.com/jacobweinberg-web/Alberti-Alpha/releases/tag/alberti-v0.1.0-alpha.1) · [Report a bug](https://github.com/jacobweinberg-web/Alberti-Alpha/issues/new/choose)
 
 Alberti is an unofficial fork of [T3 Code](https://github.com/pingdotgg/t3code). T3 Tools, Inc. has no affiliation with Alberti and does not endorse or maintain it.
+
+## Launch film
+
+Watch an agent fix a robot head that slips off its base, then see how a single ring opens a twelve-leaf iris.
+
+https://github.com/user-attachments/assets/76eef8b7-b98d-4487-9078-533cfce05704
+
+[Download the film](https://github.com/jacobweinberg-web/Alberti-Alpha/releases/download/alberti-v0.1.0-alpha.1/Alberti-Launch.mp4) · 1 min 58 sec · 1080p MP4 · English captions
 
 ## How it works
 
